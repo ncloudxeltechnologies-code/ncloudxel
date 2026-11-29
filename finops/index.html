@@ -8,6 +8,239 @@
   <link rel="stylesheet" href="/assets/css/style.css">
   <link rel="stylesheet" href="/assets/css/finops-page.css">
   <script src="/assets/js/finops-page.js" defer></script>
+  
+<style>
+/* =========================================
+   FINOPS NAVIGATION - COMMON QUESTIONS
+========================================= */
+
+.fp-section-nav {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    gap: 12px !important;
+    margin: 35px auto !important;
+}
+
+.fp-section-nav a {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 13px 20px !important;
+    border: 1px solid #31517E !important;
+    border-radius: 9px !important;
+    background: #111C30 !important;
+    color: #EAF2FF !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    transition: all .25s ease !important;
+}
+
+.fp-section-nav a:hover {
+    background: #245BB0 !important;
+    border-color: #4F8CFF !important;
+    color: #FFFFFF !important;
+    transform: translateY(-2px);
+}
+
+.fp-section-nav a.fp-faq-nav {
+    background: #174A91 !important;
+    border-color: #4F8CFF !important;
+    color: #FFFFFF !important;
+}
+
+/* =========================================
+   FINOPS FAQ SECTION
+========================================= */
+
+#finops-faq {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background: #0A0F1C !important;
+    padding: 85px 20px !important;
+    scroll-margin-top: 100px;
+}
+
+#finops-faq .ob-section-heading {
+    display: block !important;
+    text-align: center !important;
+    max-width: 850px !important;
+    margin: 0 auto 45px !important;
+}
+
+#finops-faq .ob-section-heading .ob-eyebrow {
+    color: #6FA3FF !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    letter-spacing: 2px !important;
+}
+
+#finops-faq .ob-section-heading h2 {
+    color: #F5F7FC !important;
+    font-size: clamp(30px, 4vw, 42px) !important;
+    font-weight: 750 !important;
+    margin: 15px 0 !important;
+}
+
+#finops-faq .ob-section-heading p {
+    color: #AAB9D0 !important;
+    line-height: 1.8 !important;
+}
+
+/* FAQ CONTAINER */
+
+#finops-faq .ob-faq-list {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 13px !important;
+    width: 100% !important;
+    max-width: 1000px !important;
+    margin: 0 auto !important;
+}
+
+/* FAQ CARDS */
+
+#finops-faq details.ob-faq-item {
+    display: block !important;
+    background: #111C30 !important;
+    border: 1px solid #293F5E !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    transition: .25s ease !important;
+}
+
+#finops-faq details.ob-faq-item:hover {
+    border-color: #4F8CFF !important;
+    background: #142139 !important;
+}
+
+#finops-faq details.ob-faq-item[open] {
+    background: #14243C !important;
+    border-color: #4F8CFF !important;
+}
+
+/* QUESTION */
+
+#finops-faq details.ob-faq-item > summary {
+    display: flex !important;
+    align-items: center !important;
+    position: relative !important;
+    min-height: 72px !important;
+    padding: 18px 75px 18px 24px !important;
+    color: #F5F7FC !important;
+    font-family: Inter, Arial, sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 650 !important;
+    line-height: 1.6 !important;
+    cursor: pointer !important;
+    list-style: none !important;
+    background: transparent !important;
+    border: none !important;
+    box-sizing: border-box !important;
+}
+
+#finops-faq details.ob-faq-item > summary::-webkit-details-marker {
+    display: none !important;
+}
+
+#finops-faq details.ob-faq-item > summary::marker {
+    content: "" !important;
+}
+
+/* PLUS BUTTON */
+
+#finops-faq details.ob-faq-item > summary::after {
+    content: "+" !important;
+    position: absolute !important;
+    right: 22px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    width: 34px !important;
+    height: 34px !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    border-radius: 50% !important;
+    background: #203B60 !important;
+    color: #83B5FF !important;
+    font-family: Arial, sans-serif !important;
+    font-size: 25px !important;
+    font-weight: 400 !important;
+}
+
+#finops-faq details.ob-faq-item[open] > summary::after {
+    content: "−" !important;
+    background: #397DE0 !important;
+    color: #FFFFFF !important;
+}
+
+/* ANSWER */
+
+#finops-faq .ob-faq-answer {
+    display: block !important;
+    padding: 0 24px 23px !important;
+    border-top: 1px solid #293F5E !important;
+}
+
+#finops-faq .ob-faq-answer p {
+    color: #B9C8DD !important;
+    font-size: 15px !important;
+    line-height: 1.9 !important;
+    margin: 17px 0 0 !important;
+}
+
+/* ACCESSIBILITY */
+
+#finops-faq summary:focus-visible {
+    outline: 2px solid #4F8CFF !important;
+    outline-offset: -3px !important;
+}
+
+/* MOBILE */
+
+@media(max-width: 768px) {
+
+    .fp-section-nav {
+        gap: 8px !important;
+    }
+
+    .fp-section-nav a {
+        padding: 10px 12px !important;
+        font-size: 12px !important;
+    }
+
+    #finops-faq {
+        padding: 55px 15px !important;
+    }
+
+    #finops-faq details.ob-faq-item > summary {
+        min-height: 65px !important;
+        padding: 15px 55px 15px 16px !important;
+        font-size: 14px !important;
+    }
+
+    #finops-faq details.ob-faq-item > summary::after {
+        right: 13px !important;
+        width: 29px !important;
+        height: 29px !important;
+        font-size: 21px !important;
+    }
+
+    #finops-faq .ob-faq-answer {
+        padding: 0 16px 18px !important;
+    }
+
+    #finops-faq .ob-faq-answer p {
+        font-size: 14px !important;
+    }
+}
+
+</style>
 </head>
 <body>
 
@@ -23,8 +256,7 @@
     </a>
 
     <nav class="nav-links">
- <a href="/"></a>
-      <a href="/Home/"></a>
+
       <a href="/about/">About us</a>
       <a href="/services/">Services</a>
       <a href="/industry/">Industries</a>
@@ -51,12 +283,15 @@
         <p class="fp-intro-copy">Understand where your cloud budget is being spent, identify avoidable waste and make informed decisions as your business grows. ncloudxel Technologies helps align engineering, finance and business priorities while keeping performance, security and reliability in focus.</p>
       </div>
 
-      <nav class="fp-section-nav" aria-label="FinOps page sections">
-        <a href="/finops/#how-we-work">How We Work</a>
-        <a href="/finops/#service-packages">Service Packages</a>
-        <a href="/finops/#optimization-process">Our Process</a>
-        <a href="/finops/#what-we-measure">What We Measure</a>
-      </nav>
+
+		<nav class="fp-section-nav" aria-label="FinOps page sections">
+		  <a href="#how-we-work">How We Work</a>
+		  <a href="#service-packages">Service Packages</a>
+		  <a href="#optimization-process">Our Process</a>
+		  <a href="#what-we-measure">What We Measure</a>
+		  <a href="#finops-faq" class="fp-faq-nav">+ Common Questions</a>
+		</nav>
+
 
       <div class="fp-value-row">
         <div><span class="fp-tick">✓</span> Practical recommendations</div>
@@ -213,6 +448,245 @@
     </div>
   </section>
 
+<!-- FREQUENTLY ASKED QUESTIONS -->
+<section class="ob-section ob-section-alt" id="finops-faq">
+  <div class="container">
+
+    <div class="ob-section-heading">
+      <span class="ob-eyebrow">COMMON QUESTIONS</span>
+      <h2>Frequently Asked Questions</h2>
+      <p>
+        Understand how nCloudxel helps organizations reduce
+        cloud spending, eliminate infrastructure waste,
+        improve resource utilization and build a sustainable
+        FinOps practice.
+      </p>
+    </div>
+
+    <div class="ob-faq-list">
+
+      <details class="ob-faq-item">
+        <summary>
+          How much can we actually save on our AWS bill?
+        </summary>
+        <div class="ob-faq-answer">
+          <p>
+            Savings depend on your existing cloud architecture,
+            resource utilization, workloads and purchasing
+            commitments. We begin with a detailed cost assessment
+            to identify idle resources, overprovisioned instances,
+            storage inefficiencies, unused services and
+            opportunities for pricing optimization. We prioritize
+            recommendations based on potential savings, business
+            impact and implementation effort rather than promising
+            a fixed percentage reduction.
+          </p>
+        </div>
+      </details>
+
+      <details class="ob-faq-item">
+        <summary>
+          Will cost optimization affect our application's performance or reliability?
+        </summary>
+        <div class="ob-faq-answer">
+          <p>
+            No optimization should compromise application
+            performance, availability or reliability. We evaluate
+            workload behavior, CPU and memory utilization,
+            performance metrics, traffic patterns and availability
+            requirements before recommending changes. Our approach
+            focuses on eliminating unnecessary spending while
+            maintaining appropriate performance, resilience
+            and scalability.
+          </p>
+        </div>
+      </details>
+
+      <details class="ob-faq-item">
+        <summary>
+          What is FinOps, and do we need a dedicated FinOps team?
+        </summary>
+        <div class="ob-faq-answer">
+          <p>
+            FinOps is a collaborative approach that brings
+            engineering, finance and business teams together
+            to manage cloud spending and maximize business value.
+            You do not necessarily need a dedicated FinOps team
+            to get started. We help establish cost visibility,
+            accountability, budgets, allocation practices,
+            reporting and optimization processes that can
+            grow with your organization.
+          </p>
+        </div>
+      </details>
+
+      <details class="ob-faq-item">
+        <summary>
+          How quickly will we see a reduction in our AWS bill?
+        </summary>
+        <div class="ob-faq-answer">
+          <p>
+            The timeline depends on the complexity of your
+            infrastructure and the changes required. Some
+            opportunities, such as removing unused resources
+            or cleaning up unattached storage, can be implemented
+            relatively quickly. Other improvements, including
+            architectural changes, workload modernization and
+            purchasing commitments, require planning and
+            validation. We prioritize quick wins alongside
+            longer-term cost optimization initiatives.
+          </p>
+        </div>
+      </details>
+
+      <details class="ob-faq-item">
+        <summary>
+          Are we paying for AWS resources that we are not actually using?
+        </summary>
+        <div class="ob-faq-answer">
+          <p>
+            This is one of the most common sources of cloud waste.
+            We analyze idle EC2 instances, unattached EBS volumes,
+            unused snapshots, underutilized databases, oversized
+            compute resources, inactive load balancers and
+            unnecessary storage. We identify opportunities
+            to rightsize, consolidate, schedule or safely
+            decommission resources based on workload requirements.
+          </p>
+        </div>
+      </details>
+
+      <details class="ob-faq-item">
+        <summary>
+          Can you optimize EC2, RDS, EKS and other AWS services?
+        </summary>
+        <div class="ob-faq-answer">
+          <p>
+            Yes. We assess a broad range of AWS services,
+            including EC2, RDS, EKS, ECS, Lambda, S3, EBS,
+            CloudFront, NAT Gateway and data transfer.
+            Recommendations may include rightsizing, storage
+            tier optimization, workload scheduling, autoscaling,
+            architecture improvements and appropriate pricing
+            models based on actual usage patterns.
+          </p>
+        </div>
+      </details>
+
+      <details class="ob-faq-item">
+        <summary>
+          Can you help us reduce costs through Reserved Instances and Savings Plans?
+        </summary>
+        <div class="ob-faq-answer">
+          <p>
+            Yes. We evaluate workload stability, historical
+            utilization and future capacity requirements to
+            identify suitable opportunities for AWS Savings
+            Plans and Reserved Instances. We help assess
+            commitment levels, coverage, utilization and
+            potential financial benefits while avoiding
+            unnecessary long-term commitments.
+          </p>
+        </div>
+      </details>
+
+      <details class="ob-faq-item">
+        <summary>
+          Can you reduce our monitoring, logging and software licensing costs?
+        </summary>
+        <div class="ob-faq-answer">
+          <p>
+            Yes. We assess monitoring and observability licensing,
+            log ingestion volumes, data retention policies and
+            infrastructure costs. Where technically and
+            operationally appropriate, we can help transition
+            to open-source alternatives such as Prometheus,
+            Grafana and OpenSearch, with suitable alerting,
+            centralized logging and optimized data retention.
+            We also consider migration effort, support requirements
+            and the total cost of ownership before recommending
+            a replacement.
+          </p>
+        </div>
+      </details>
+
+      <details class="ob-faq-item">
+        <summary>
+          Why is our AWS bill increasing even when our application traffic is not growing?
+        </summary>
+        <div class="ob-faq-answer">
+          <p>
+            Cloud costs can increase because of inefficient
+            resource allocation, data transfer charges,
+            growing log volumes, storage accumulation,
+            background workloads, backup retention and
+            misconfigured autoscaling. We investigate billing
+            trends, service-level cost breakdowns and usage
+            patterns to identify the underlying cost drivers
+            and recommend corrective actions.
+          </p>
+        </div>
+      </details>
+
+      <details class="ob-faq-item">
+        <summary>
+          Can you optimize AWS costs across multiple accounts and environments?
+        </summary>
+        <div class="ob-faq-answer">
+          <p>
+            Yes. We can assess multi-account AWS environments,
+            including development, testing, staging and
+            production workloads. We help establish consolidated
+            cost visibility, account-level allocation, tagging
+            standards, budgets and cost reporting. This makes
+            it easier to identify spending patterns and
+            optimization opportunities across teams and
+            business units.
+          </p>
+        </div>
+      </details>
+
+      <details class="ob-faq-item">
+        <summary>
+          How do you ensure that cost savings continue over time?
+        </summary>
+        <div class="ob-faq-answer">
+          <p>
+            Cost optimization should be an ongoing process
+            rather than a one-time exercise. We help implement
+            cost monitoring, AWS Budgets, anomaly detection,
+            resource tagging, utilization reviews and periodic
+            optimization assessments. These practices help
+            identify new inefficiencies, track savings and
+            maintain financial accountability as workloads grow.
+          </p>
+        </div>
+      </details>
+
+      <details class="ob-faq-item">
+        <summary>
+          Do we need to migrate or redesign our entire AWS infrastructure?
+        </summary>
+        <div class="ob-faq-answer">
+          <p>
+            No. Many cost improvements can be achieved without
+            major infrastructure changes or application
+            migrations. We first evaluate your existing
+            architecture and identify low-risk optimization
+            opportunities. Where architectural modernization
+            could deliver additional long-term benefits,
+            we provide a phased roadmap based on business
+            priorities, technical feasibility and expected
+            return on investment.
+          </p>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+<!-- END FREQUENTLY ASKED QUESTIONS -->
+
   <!-- CONTACT CTA -->
   <section class="fp-section fp-contact-section" id="finops-contact">
     <div class="container">
@@ -233,12 +707,6 @@
   </section>
 </main>
 
-<!-- WHATSAPP -->
-<div class="whatsapp-wrapper">
-  <a href="https://wa.me/919311663343" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
-    <img src="assets/images/whatsapp.png" alt="WhatsApp">
-  </a>
-</div>
 
 <!-- FOOTER -->
 <footer class="footer">
@@ -266,17 +734,16 @@
         </ul>
       </div>
 
-  <!-- Services -->
+      <!-- Services -->
       <div class="footer-column">
         <h4>Services</h4>
         <ul>
         <li><a href="/cloud-datacenter/">Cloud & DC Consulting</a></li>
           <li><a href="/devops/">DevOps Engineering</a></li>
-          <li><a href="/devsecops/">Security & Compliance</a></li>
+          <li><a href="/security/">Security & Compliance</a></li>
           <li><a href="/finops/">FinOps Optimization</a></li>
         </ul>
       </div>
-
 
       <!-- Contact -->
       <div class="footer-column">
@@ -305,14 +772,7 @@
 
   </div>
   
-<div class="whatsapp-wrapper">
-    <a href="https://wa.me/919311663343"
-       class="whatsapp-float"
-       target="_blank"
-       aria-label="Chat with us on WhatsApp">
-        <img src="assets/images/whatsapp.png" alt="WhatsApp">
-            </a>
-</div>
+
 </footer>
 
 <script>
