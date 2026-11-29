@@ -8,14 +8,128 @@
 <link rel="stylesheet" href="/assets/css/style.css">
 <link rel="stylesheet" href="/assets/css/devops-page.css">
 <script src="/assets/js/devops-page.js" defer></script>
+<script>
+/* =========================================
+   DEVOPS FAQ
+========================================= */
+
+.dvo-faq-list {
+  max-width: 1000px;
+  margin: 38px auto 0;
+  display: grid;
+  gap: 14px;
+}
+
+.dvo-faq-item {
+  background: #111D31;
+  border: 1px solid #263B59;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: border-color 0.25s ease,
+              background 0.25s ease,
+              transform 0.25s ease;
+}
+
+.dvo-faq-item:hover {
+  border-color: #4F8CFF;
+  transform: translateY(-2px);
+}
+
+.dvo-faq-item summary {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 66px;
+  padding: 20px 72px 20px 24px;
+  color: #F4F7FC;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.55;
+  cursor: pointer;
+  list-style: none;
+}
+
+.dvo-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.dvo-faq-item summary::after {
+  content: "+";
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #203B61;
+  color: #82B5FF;
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.dvo-faq-item[open] {
+  border-color: #397DE0;
+  background: #13223A;
+}
+
+.dvo-faq-item[open] summary::after {
+  content: "−";
+  background: #397DE0;
+  color: #FFFFFF;
+}
+
+.dvo-faq-answer {
+  padding: 0 24px 22px;
+  border-top: 1px solid rgba(130, 181, 255, 0.13);
+}
+
+.dvo-faq-answer p {
+  margin: 17px 0 0;
+  color: #B9C8DD;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+@media (max-width: 600px) {
+  .dvo-faq-list {
+    margin-top: 26px;
+    gap: 11px;
+  }
+
+  .dvo-faq-item summary {
+    min-height: 60px;
+    padding: 17px 60px 17px 17px;
+    font-size: 14px;
+  }
+
+  .dvo-faq-item summary::after {
+    right: 15px;
+    width: 29px;
+    height: 29px;
+    font-size: 21px;
+  }
+
+  .dvo-faq-answer {
+    padding: 0 17px 18px;
+  }
+
+  .dvo-faq-answer p {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+}
+</script>
 </head>
 <body>
 
 <header class="premium-header"><div class="container header-inner">
 <a class="site-logo" href="/index/"><span class="brand-main">ncloudxel</span><span class="brand-sub">TECHNOLOGIES</span></a>
 <nav class="nav-links" aria-label="Main navigation">
- <a href="/"></a>
-      <a href="/Home/"></a>
       <a href="/about/">About us</a>
       <a href="/services/">Services</a>
       <a href="/industry/">Industries</a>
@@ -33,7 +147,13 @@
 <h1>DevOps Consulting &amp; Transformation Services</h1>
 <p class="dvo-subtitle">Accelerate CI/CD maturity with enterprise-grade DevOps strategy and implementation.</p>
 <p class="dvo-intro-copy">What is the optimal DevOps strategy to accelerate your CI/CD maturity? Which tools and engineering practices best support your software delivery lifecycle? ncloudxel Technologies helps organizations assess delivery workflows, improve automation, modernize cloud-native platforms and establish repeatable DevOps practices aligned with business objectives. Whether you are modernizing legacy infrastructure, optimizing existing pipelines or launching a new digital initiative, we help define a practical transformation path.</p></div>
-<nav class="dvo-section-nav" aria-label="Page sections"><a href="/devops/#how-we-work">How We Work</a><a href="/devops/#service-packages">Service Packages</a><a href="/devops/#delivery-process">Our Process</a><a href="/devops/#what-we-measure">What We Measure</a></nav>
+<nav class="dvo-section-nav" aria-label="Page sections">
+  <a href="/devops/#how-we-work">How We Work</a>
+  <a href="/devops/#service-packages">Service Packages</a>
+  <a href="/devops/#delivery-process">Our Process</a>
+  <a href="/devops/#what-we-measure">What We Measure</a>
+  <a href="/devops/#devops-faq">Common Questions</a>
+</nav>
 <div class="dvo-value-row"><span>✓ Faster, repeatable delivery</span><span>✓ Infrastructure automation</span><span>✓ Reliability and operational visibility</span></div>
 </div></section>
 
@@ -81,13 +201,172 @@
 </div><div class="dvo-note"><strong>Measurement note:</strong> these are candidate indicators. Baselines, definitions and targets are agreed with each customer; results depend on the systems, data and measurement tools available.</div>
 </div></section>
 
+<!-- DEVOPS COMMON QUESTIONS -->
+<section class="dvo-section dvo-section-alt" id="devops-faq">
+  <div class="container">
+
+    <div class="dvo-section-heading">
+      <span class="dvo-eyebrow">COMMON QUESTIONS</span>
+      <h2>DevOps &amp; CI/CD – Frequently Asked Questions</h2>
+      <p>
+        Explore how DevOps engineering, automation and modern
+        delivery practices can improve your software development
+        and operations lifecycle.
+      </p>
+    </div>
+
+    <div class="dvo-faq-list">
+
+      <details class="dvo-faq-item">
+        <summary>
+          Can you improve our existing CI/CD setup without replacing our tools?
+        </summary>
+        <div class="dvo-faq-answer">
+          <p>
+            Yes. We first review your current toolchain, repositories,
+            build processes and deployment workflows. We can work with
+            platforms such as Jenkins, GitHub Actions, GitLab CI/CD,
+            Azure DevOps and AWS CodePipeline. Our focus is to improve
+            automation, integration, security and release consistency
+            while retaining tools that already meet your requirements.
+          </p>
+        </div>
+      </details>
+
+      <details class="dvo-faq-item">
+        <summary>
+          What is the difference between DevOps consulting and DevOps implementation?
+        </summary>
+        <div class="dvo-faq-answer">
+          <p>
+            DevOps consulting focuses on evaluating your current
+            engineering practices, identifying improvement areas
+            and defining a transformation roadmap. Implementation
+            turns those recommendations into working solutions,
+            such as automated pipelines, infrastructure provisioning,
+            deployment workflows and monitoring integrations.
+            An engagement can cover consulting, implementation
+            or both, depending on your objectives.
+          </p>
+        </div>
+      </details>
+
+      <details class="dvo-faq-item">
+        <summary>
+          How do you build security and quality checks into CI/CD pipelines?
+        </summary>
+        <div class="dvo-faq-answer">
+          <p>
+            We can integrate automated code analysis, dependency
+            checks, secrets detection, container image scanning,
+            infrastructure security validation and software testing
+            into the delivery workflow. The checks and approval gates
+            are selected according to your technology stack,
+            risk profile and release requirements.
+          </p>
+        </div>
+      </details>
+
+      <details class="dvo-faq-item">
+        <summary>
+          Can infrastructure provisioning and application releases be automated together?
+        </summary>
+        <div class="dvo-faq-answer">
+          <p>
+            Yes. Infrastructure as Code tools such as Terraform
+            and AWS CloudFormation can be integrated with application
+            delivery pipelines. This enables teams to manage
+            infrastructure changes, environment configuration
+            and application deployments through controlled,
+            version-managed workflows. We also define appropriate
+            validation and approval steps for infrastructure changes.
+          </p>
+        </div>
+      </details>
+
+      <details class="dvo-faq-item">
+        <summary>
+          How do you minimize risk when deploying application updates to production?
+        </summary>
+        <div class="dvo-faq-answer">
+          <p>
+            We design deployment workflows around testing,
+            health checks, controlled release stages and
+            recovery procedures. Depending on the application,
+            options may include rolling deployments, blue-green
+            releases or canary deployments. Rollback procedures
+            are planned and validated in advance. Database
+            migrations and infrastructure changes require
+            additional safeguards because they may not be
+            safely reversible through an application rollback alone.
+          </p>
+        </div>
+      </details>
+
+      <details class="dvo-faq-item">
+        <summary>
+          Is Kubernetes mandatory for adopting DevOps practices?
+        </summary>
+        <div class="dvo-faq-answer">
+          <p>
+            No. DevOps practices can support applications running
+            on virtual machines, containers, traditional servers
+            and serverless platforms. Kubernetes is one option
+            for orchestrating containerized workloads, but it
+            introduces additional platform and operational
+            considerations. We recommend it only when the
+            application's scalability, deployment and operational
+            requirements justify its use.
+          </p>
+        </div>
+      </details>
+
+      <details class="dvo-faq-item">
+        <summary>
+          Can you support DevOps adoption across cloud and on-premises environments?
+        </summary>
+        <div class="dvo-faq-answer">
+          <p>
+            Yes. We can help establish consistent engineering
+            workflows across AWS, Azure, hybrid cloud and
+            supported on-premises environments. The approach
+            may include shared pipeline standards, Infrastructure
+            as Code, configuration management, container platforms
+            and centralized operational visibility. The design
+            depends on your existing infrastructure and governance
+            requirements.
+          </p>
+        </div>
+      </details>
+
+      <details class="dvo-faq-item">
+        <summary>
+          What happens after the automation and DevOps implementation is completed?
+        </summary>
+        <div class="dvo-faq-answer">
+          <p>
+            The implementation can include technical documentation,
+            operational runbooks, knowledge transfer and team
+            enablement. If you need continued assistance, we can
+            discuss a separate support or optimization engagement
+            covering pipeline maintenance, troubleshooting,
+            automation enhancements and operational improvements.
+            Ongoing support arrangements are agreed separately
+            based on scope and service requirements.
+          </p>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+<!-- END DEVOPS COMMON QUESTIONS -->
+
 <section class="dvo-section dvo-contact-section" id="devops-contact"><div class="container"><div class="dvo-contact-panel">
 <div><span class="dvo-eyebrow">START YOUR TRANSFORMATION</span><h2>Build a More Reliable DevOps Foundation</h2><p>Share your current delivery challenges and transformation goals. We can discuss a focused assessment and a practical roadmap for your environment.</p><div class="dvo-contact-points"><span>✓ Scope aligned to your goals</span><span>✓ Phased implementation options</span><span>✓ Clear deliverables and measures</span></div></div>
-<div class="dvo-contact-action"><a class="btn-premium" href="/mailto:info@ncloudxel.in?subject=DevOps%20Consulting%20Enquiry">Start a DevOps Conversation →</a><p>Or email <a href="/mailto:info@ncloudxel.in">info@ncloudxel.in</a></p><small>Please do not send passwords, access keys or confidential infrastructure details by email.</small></div>
+<div class="dvo-contact-action"><a class="btn-premium" href="mailto:info@ncloudxel.in?subject=DevOps%20Consulting%20Enquiry">Start a DevOps Conversation →</a><p>Or email <a href="mailto:info@ncloudxel.in">info@ncloudxel.in</a></p><small>Please do not send passwords, access keys or confidential infrastructure details by email.</small></div>
 </div></div></section>
 </main>
-
-<div class="whatsapp-wrapper"><a href="/https://wa.me/919311663343" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp"><img src="assets/images/whatsapp.png" alt="WhatsApp"></a></div>
 
 <!-- FOOTER -->
 <footer class="footer">
@@ -152,15 +431,7 @@
     </div>
 
   </div>
-  
-<div class="whatsapp-wrapper">
-    <a href="https://wa.me/919311663343"
-       class="whatsapp-float"
-       target="_blank"
-       aria-label="Chat with us on WhatsApp">
-        <img src="assets/images/whatsapp.png" alt="WhatsApp">
-            </a>
-</div>
+
 </footer>
 
 <script>
