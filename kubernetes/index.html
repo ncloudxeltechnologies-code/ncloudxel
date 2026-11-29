@@ -8,6 +8,240 @@
   <link rel="stylesheet" href="/assets/css/style.css">
   <link rel="stylesheet" href="/assets/css/kubernetes-page.css">
   <script src="/assets/js/kubernetes-page.js" defer></script>
+   <script>
+  
+/* ==========================================
+   NCLOUDXEL - KUBERNETES FAQ ACCORDION
+   Enterprise Dark Blue Theme
+========================================== */
+
+.kp-faq-section {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background: #0A0F1C !important;
+    padding: 85px 20px !important;
+    scroll-margin-top: 100px;
+}
+
+/* FAQ HEADING */
+
+.kp-faq-heading {
+    max-width: 850px !important;
+    margin: 0 auto 45px !important;
+    text-align: center !important;
+}
+
+.kp-faq-heading .kp-eyebrow {
+    color: #6FA3FF !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    letter-spacing: 2px !important;
+}
+
+.kp-faq-heading h2 {
+    color: #F5F7FC !important;
+    font-family: Inter, Arial, sans-serif !important;
+    font-size: clamp(30px, 4vw, 42px) !important;
+    font-weight: 750 !important;
+    margin: 15px 0 !important;
+}
+
+.kp-faq-heading p {
+    color: #AAB9D0 !important;
+    font-size: 16px !important;
+    line-height: 1.8 !important;
+}
+
+/* FAQ LIST */
+
+.kp-faq-list {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 14px !important;
+    max-width: 1000px !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+}
+
+/* FAQ CARD */
+
+.kp-faq-item {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    background: #111C30 !important;
+    border: 1px solid #293F5E !important;
+    border-radius: 13px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    transition: background .25s ease,
+                border-color .25s ease,
+                box-shadow .25s ease !important;
+}
+
+.kp-faq-item:hover {
+    background: #142139 !important;
+    border-color: #4F8CFF !important;
+}
+
+.kp-faq-item[open] {
+    background: #14243C !important;
+    border-color: #4F8CFF !important;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .18) !important;
+}
+
+/* QUESTION */
+
+.kp-faq-item > summary {
+    display: flex !important;
+    align-items: center !important;
+    position: relative !important;
+    width: 100% !important;
+    min-height: 76px !important;
+    box-sizing: border-box !important;
+    padding: 20px 78px 20px 25px !important;
+    margin: 0 !important;
+    background: transparent !important;
+    color: #F4F7FC !important;
+    font-family: Inter, Arial, sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 650 !important;
+    line-height: 1.6 !important;
+    text-align: left !important;
+    cursor: pointer !important;
+    list-style: none !important;
+    border: none !important;
+    outline: none !important;
+}
+
+/* REMOVE DEFAULT ARROW */
+
+.kp-faq-item > summary::-webkit-details-marker {
+    display: none !important;
+}
+
+.kp-faq-item > summary::marker {
+    content: "" !important;
+}
+
+/* PLUS ICON */
+
+.kp-faq-item > summary::after {
+    content: "+" !important;
+    position: absolute !important;
+    right: 22px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    width: 36px !important;
+    height: 36px !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    border-radius: 50% !important;
+    background: #203B60 !important;
+    color: #83B5FF !important;
+    font-family: Arial, sans-serif !important;
+    font-size: 26px !important;
+    font-weight: 400 !important;
+    line-height: 1 !important;
+    transition: background .25s ease, color .25s ease !important;
+}
+
+/* MINUS ICON */
+
+.kp-faq-item[open] > summary::after {
+    content: "−" !important;
+    background: #397DE0 !important;
+    color: #FFFFFF !important;
+}
+
+/* ANSWER AREA */
+
+.kp-faq-answer {
+    display: block !important;
+    padding: 0 25px 25px !important;
+    margin: 0 !important;
+    background: transparent !important;
+    border-top: 1px solid #293F5E !important;
+}
+
+.kp-faq-answer p {
+    color: #B9C8DD !important;
+    font-family: Inter, Arial, sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    line-height: 1.9 !important;
+    margin: 18px 0 0 !important;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.kp-faq-item > summary:focus-visible {
+    outline: 2px solid #4F8CFF !important;
+    outline-offset: -4px !important;
+}
+
+/* FAQ NAVIGATION LINK */
+
+.kp-section-nav a.kp-faq-nav {
+    background: #174A91 !important;
+    border: 1px solid #4F8CFF !important;
+    color: #FFFFFF !important;
+}
+
+.kp-section-nav a.kp-faq-nav:hover {
+    background: #245BB0 !important;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .kp-faq-section {
+        padding: 55px 15px !important;
+    }
+
+    .kp-faq-heading {
+        margin-bottom: 30px !important;
+    }
+
+    .kp-faq-heading h2 {
+        font-size: 30px !important;
+    }
+
+    .kp-faq-heading p {
+        font-size: 14px !important;
+    }
+
+    .kp-faq-list {
+        gap: 11px !important;
+    }
+
+    .kp-faq-item > summary {
+        min-height: 66px !important;
+        padding: 16px 58px 16px 17px !important;
+        font-size: 14px !important;
+    }
+
+    .kp-faq-item > summary::after {
+        right: 13px !important;
+        width: 30px !important;
+        height: 30px !important;
+        font-size: 22px !important;
+    }
+
+    .kp-faq-answer {
+        padding: 0 17px 19px !important;
+    }
+
+    .kp-faq-answer p {
+        font-size: 14px !important;
+        line-height: 1.8 !important;
+    }
+}
+ </script>
 </head>
 <body>
 
@@ -22,8 +256,7 @@
       <span class="brand-sub">TECHNOLOGIES</span>
     </a>
     <nav class="nav-links">
- <a href="/"></a>
-      <a href="/Home/"></a>
+
       <a href="/about/">About us</a>
       <a href="/services/">Services</a>
       <a href="/industry/">Industries</a>
@@ -47,12 +280,15 @@
         <p class="kp-intro-copy">From Kubernetes readiness and cluster architecture to platform engineering, GitOps and ongoing optimization, ncloudxel Technologies helps organizations build and improve cloud-native environments aligned with application and business requirements.</p>
       </div>
 
-      <nav class="kp-section-nav" aria-label="Kubernetes page sections">
-        <a href="/kubernetes/#how-we-work">How We Work</a>
-        <a href="/kubernetes/#service-packages">Service Packages</a>
-        <a href="/kubernetes/#implementation-process">Our Process</a>
-        <a href="/kubernetes/#what-we-measure">What We Measure</a>
-      </nav>
+
+	<nav class="kp-section-nav" aria-label="Kubernetes page sections">
+	  <a href="#how-we-work">How We Work</a>
+	  <a href="#service-packages">Service Packages</a>
+	  <a href="#implementation-process">Our Process</a>
+	  <a href="#what-we-measure">What We Measure</a>
+	  <a href="#kubernetes-faq" class="kp-faq-nav">Common Questions</a>
+	</nav>
+
 
       <div class="kp-value-row">
         <div><span class="kp-tick">✓</span> Architecture-led recommendations</div>
@@ -185,6 +421,183 @@
     </div>
   </section>
 
+<!-- =========================================
+     KUBERNETES FREQUENTLY ASKED QUESTIONS
+========================================= -->
+
+<section class="kp-section kp-faq-section" id="kubernetes-faq">
+  <div class="container">
+
+    <div class="kp-section-heading kp-faq-heading">
+      <span class="kp-eyebrow">COMMON QUESTIONS</span>
+      <h2>Frequently Asked Questions</h2>
+      <p>
+        Explore common questions about Kubernetes adoption,
+        container platforms, Amazon EKS, application modernization,
+        platform engineering, security and operational reliability.
+      </p>
+    </div>
+
+    <div class="kp-faq-list">
+
+      <!-- FAQ 1 -->
+      <details class="kp-faq-item">
+        <summary>
+          Do we actually need Kubernetes, or is Docker and Docker Compose enough?
+        </summary>
+        <div class="kp-faq-answer">
+          <p>
+            Not every application needs Kubernetes. Docker and Docker
+            Compose can be effective for smaller applications,
+            development environments and relatively simple deployments.
+            Kubernetes becomes valuable when applications require
+            container orchestration, automated scaling, service discovery,
+            self-healing, high availability and more complex deployment
+            strategies. We assess your application architecture, growth
+            expectations and operational requirements before recommending
+            the right platform.
+          </p>
+        </div>
+      </details>
+
+      <!-- FAQ 2 -->
+      <details class="kp-faq-item">
+        <summary>
+          Which Kubernetes platform should we choose: Amazon EKS, Google GKE or Azure AKS?
+        </summary>
+        <div class="kp-faq-answer">
+          <p>
+            The right platform depends on your existing cloud ecosystem,
+            workload requirements, engineering capabilities, integrations
+            and budget. Amazon EKS is a strong choice for AWS-centric
+            environments, GKE offers deep integration with Google Cloud,
+            and AKS integrates closely with Microsoft Azure. We help
+            evaluate the platforms based on operational complexity,
+            scalability, security, networking, managed services and
+            total cost of ownership.
+          </p>
+        </div>
+      </details>
+
+      <!-- FAQ 3 -->
+      <details class="kp-faq-item">
+        <summary>
+          How does migration to Kubernetes from ECS, Docker Swarm or traditional infrastructure work?
+        </summary>
+        <div class="kp-faq-answer">
+          <p>
+            We follow a structured migration approach that begins with
+            application discovery and dependency assessment. We evaluate
+            existing containers, networking, storage, deployment pipelines
+            and service dependencies before designing the Kubernetes
+            architecture. Migration can include container standardization,
+            Kubernetes manifests or Helm charts, CI/CD integration,
+            testing and phased workload deployment. We aim to minimize
+            disruption and validate application functionality before
+            production cutover.
+          </p>
+        </div>
+      </details>
+
+      <!-- FAQ 4 -->
+      <details class="kp-faq-item">
+        <summary>
+          How much does it cost to deploy and operate Kubernetes?
+        </summary>
+        <div class="kp-faq-answer">
+          <p>
+            Kubernetes costs depend on cluster management fees, worker
+            nodes, compute capacity, storage, networking, load balancers,
+            monitoring and logging. Additional costs may arise from
+            autoscaling, cross-zone data transfer and observability
+            platforms. We assess workload requirements and expected
+            utilization to recommend an appropriately sized architecture.
+            Our objective is to balance infrastructure efficiency,
+            operational overhead and application reliability.
+          </p>
+        </div>
+      </details>
+
+      <!-- FAQ 5 -->
+      <details class="kp-faq-item">
+        <summary>
+          How do you handle Kubernetes node failures, availability zone failures and application outages?
+        </summary>
+        <div class="kp-faq-answer">
+          <p>
+            We design Kubernetes environments with appropriate resilience
+            mechanisms, including multi-zone deployments, node health
+            monitoring, pod replicas, readiness and liveness probes,
+            Pod Disruption Budgets and workload rescheduling. Where
+            required, we implement autoscaling, cluster recovery procedures
+            and backup strategies. The architecture is designed around
+            application availability requirements and agreed recovery
+            objectives.
+          </p>
+        </div>
+      </details>
+
+      <!-- FAQ 6 -->
+      <details class="kp-faq-item">
+        <summary>
+          How do you secure Kubernetes clusters and container workloads?
+        </summary>
+        <div class="kp-faq-answer">
+          <p>
+            We implement security controls across the cluster, container
+            images, workloads and deployment pipelines. This can include
+            Kubernetes RBAC, IAM integration, network policies, secrets
+            management, image vulnerability scanning, admission controls,
+            runtime monitoring and least-privilege access. We also review
+            cluster configuration, API access, audit logging and compliance
+            requirements to strengthen the overall security posture.
+          </p>
+        </div>
+      </details>
+
+      <!-- FAQ 7 -->
+      <details class="kp-faq-item">
+        <summary>
+          Can Kubernetes automatically scale applications based on traffic and resource utilization?
+        </summary>
+        <div class="kp-faq-answer">
+          <p>
+            Yes. Kubernetes supports horizontal pod autoscaling, vertical
+            pod autoscaling and cluster autoscaling capabilities. We
+            configure scaling policies based on CPU, memory and, where
+            appropriate, custom application metrics. For cloud environments
+            such as Amazon EKS, we can integrate node provisioning and
+            autoscaling mechanisms to accommodate changing workload demands
+            while managing infrastructure costs.
+          </p>
+        </div>
+      </details>
+
+      <!-- FAQ 8 -->
+      <details class="kp-faq-item">
+        <summary>
+          Do you provide ongoing Kubernetes monitoring, upgrades and operational support?
+        </summary>
+        <div class="kp-faq-answer">
+          <p>
+            Yes. We help establish operational practices covering cluster
+            monitoring, application health, resource utilization, security
+            updates, Kubernetes version upgrades, backup validation and
+            incident management. We can integrate Prometheus, Grafana,
+            AWS CloudWatch and OpenTelemetry to provide visibility into
+            cluster and application performance. Support arrangements can
+            be tailored to your operational requirements and agreed
+            service scope.
+          </p>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- END KUBERNETES FAQ -->
+
   <!-- CONTACT CTA -->
   <section class="kp-section kp-contact-section" id="kubernetes-contact">
     <div class="container">
@@ -205,12 +618,6 @@
   </section>
 </main>
 
-<!-- WHATSAPP -->
-<div class="whatsapp-wrapper">
-  <a href="https://wa.me/919311663343" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
-    <img src="assets/images/whatsapp.png" alt="WhatsApp">
-  </a>
-</div>
 
 <!-- FOOTER -->
 <footer class="footer">
@@ -277,14 +684,7 @@
 
   </div>
   
-<div class="whatsapp-wrapper">
-    <a href="https://wa.me/919311663343"
-       class="whatsapp-float"
-       target="_blank"
-       aria-label="Chat with us on WhatsApp">
-        <img src="assets/images/whatsapp.png" alt="WhatsApp">
-            </a>
-</div>
+
 </footer>
 
 <script>
