@@ -61,3 +61,118 @@ html{scroll-behavior:smooth;scroll-padding-top:110px}
 @media(max-width:760px){html{scroll-padding-top:85px}.dvo-section{padding:60px 0}.dvo-approach-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dvo-package-grid{grid-template-columns:1fr;gap:20px}.dvo-package-intro{min-height:0}.dvo-metrics-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dvo-contact-panel{grid-template-columns:1fr;gap:24px}.dvo-contact-action{text-align:left}}
 @media(max-width:460px){.dvo-section{padding:48px 0}.dvo-section-nav{display:grid;grid-template-columns:1fr 1fr}.dvo-section-nav a{padding:0 8px;font-size:10px}.dvo-approach-grid,.dvo-metrics-grid{grid-template-columns:1fr}.dvo-approach-card{min-height:0}.dvo-process-step{align-items:flex-start;padding:14px;gap:12px}.dvo-process-step>span{flex-basis:36px;width:36px;height:36px}.dvo-contact-panel{padding:22px 18px}.dvo-contact-action .btn-premium{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important}}
+
+/* =========================================
+   DEVOPS FAQ
+========================================= */
+
+.dvo-faq-list {
+  max-width: 1000px;
+  margin: 38px auto 0;
+  display: grid;
+  gap: 14px;
+}
+
+.dvo-faq-item {
+  background: #111D31;
+  border: 1px solid #263B59;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: border-color 0.25s ease,
+              background 0.25s ease,
+              transform 0.25s ease;
+}
+
+.dvo-faq-item:hover {
+  border-color: #4F8CFF;
+  transform: translateY(-2px);
+}
+
+.dvo-faq-item summary {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 66px;
+  padding: 20px 72px 20px 24px;
+  color: #F4F7FC;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.55;
+  cursor: pointer;
+  list-style: none;
+}
+
+.dvo-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.dvo-faq-item summary::after {
+  content: "+";
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #203B61;
+  color: #82B5FF;
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.dvo-faq-item[open] {
+  border-color: #397DE0;
+  background: #13223A;
+}
+
+.dvo-faq-item[open] summary::after {
+  content: "−";
+  background: #397DE0;
+  color: #FFFFFF;
+}
+
+.dvo-faq-answer {
+  padding: 0 24px 22px;
+  border-top: 1px solid rgba(130, 181, 255, 0.13);
+}
+
+.dvo-faq-answer p {
+  margin: 17px 0 0;
+  color: #B9C8DD;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+@media (max-width: 600px) {
+  .dvo-faq-list {
+    margin-top: 26px;
+    gap: 11px;
+  }
+
+  .dvo-faq-item summary {
+    min-height: 60px;
+    padding: 17px 60px 17px 17px;
+    font-size: 14px;
+  }
+
+  .dvo-faq-item summary::after {
+    right: 15px;
+    width: 29px;
+    height: 29px;
+    font-size: 21px;
+  }
+
+  .dvo-faq-answer {
+    padding: 0 17px 18px;
+  }
+
+  .dvo-faq-answer p {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+}
