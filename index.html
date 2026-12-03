@@ -137,7 +137,7 @@ We design, secure, and scale cloud-native and AI-powered systems with production
         </div>
       </a>
 
-      <a href="finops/" class="service-card-link">
+      <a href="finops/" class="service-card-link offer-trigger" data-offer="finops">
         <div class="service-card">
           <h2>FinOps & Cost Optimization</h2>
           <p>
@@ -147,7 +147,7 @@ We design, secure, and scale cloud-native and AI-powered systems with production
         </div>
       </a>
 
-      <a href="observability/" class="service-card-link">
+      <a href="observability/" class="service-card-link offer-trigger" data-offer="observability">
         <div class="service-card">
           <h2>Observability & Reliability</h2>
           <p>
@@ -457,6 +457,104 @@ document.querySelectorAll(".nav-menu a").forEach(link => {
     menu.classList.remove("active");
   });
 });
+</script>
+
+<!-- LIMITED-TIME FINOPS / OBSERVABILITY OFFER -->
+<div id="launchOfferPopup" class="launch-offer-popup"
+     aria-hidden="true">
+  <div class="launch-offer-backdrop" data-close-offer></div>
+
+  <section class="launch-offer-dialog" role="dialog"
+           aria-modal="true" aria-labelledby="launchOfferTitle"
+           aria-describedby="launchOfferDescription">
+    <button type="button" class="launch-offer-close"
+            id="closeLaunchOffer" aria-label="Close offer">&times;</button>
+
+    <span class="launch-offer-eyebrow">EXCLUSIVE LAUNCH OFFER</span>
+    <h2 id="launchOfferTitle">A special offer for your cloud journey</h2>
+    <div class="launch-offer-discount">SAVE UP TO <strong>30%</strong></div>
+    <h3>Limited-Time Launch Pricing</h3>
+    <p id="launchOfferDescription">
+      Explore special launch pricing on AWS Cost Optimization and
+      Observability services from nCloudxel Technologies.
+    </p>
+    <a class="launch-offer-claim" id="claimLaunchOffer"
+       href="/finops/?offer=launch30">
+      Claim My Offer
+      <span aria-hidden="true">&rarr;</span>
+    </a>
+    <p class="launch-offer-note">
+      Offer subject to service scope and eligibility. Contact us for details.
+    </p>
+  </section>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const popup = document.getElementById("launchOfferPopup");
+  const closeButton = document.getElementById("closeLaunchOffer");
+  const claimButton = document.getElementById("claimLaunchOffer");
+  const triggers = document.querySelectorAll(".offer-trigger");
+  const storageKey = "ncloudxelLaunchOfferShown";
+
+  if (!popup || !triggers.length) return;
+
+  let activeTrigger = null;
+
+  function openOffer(event, trigger) {
+
+    if (event && event.type === "click") {
+      event.preventDefault();
+    }
+
+    activeTrigger = trigger;
+    sessionStorage.setItem(storageKey, "yes");
+    popup.classList.add("is-visible");
+    popup.setAttribute("aria-hidden", "false");
+    document.body.classList.add("offer-popup-open");
+
+    if (closeButton) closeButton.focus();
+  }
+
+  function closeOffer() {
+    popup.classList.remove("is-visible");
+    popup.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("offer-popup-open");
+
+    if (activeTrigger) activeTrigger.focus();
+  }
+
+  triggers.forEach(function (trigger) {
+    trigger.addEventListener("mouseenter", function (event) {
+      openOffer(event, trigger);
+    });
+
+    trigger.addEventListener("click", function (event) {
+      openOffer(event, trigger);
+    });
+  });
+
+  if (closeButton) closeButton.addEventListener("click", closeOffer);
+
+  popup.querySelectorAll("[data-close-offer]").forEach(function (element) {
+    element.addEventListener("click", closeOffer);
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && popup.classList.contains("is-visible")) {
+      closeOffer();
+    }
+  });
+
+  // The claim link intentionally leads to the FinOps packages page.
+  if (claimButton) {
+    claimButton.addEventListener("click", function () {
+      window.location.href = "/finops/?offer=launch30";
+    });
+  }
+});
+</script>
+
 </body>
 </html>
 
