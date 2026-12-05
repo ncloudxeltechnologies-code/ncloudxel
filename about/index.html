@@ -5,6 +5,65 @@
   <title>About Us | ncloudxel Technologies</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="/assets/css/style.css">
+
+<style>
+/* nCloudxel About page — aligned with the refreshed homepage */
+.nc-about{--ab-bg:#0b1424;--ab-panel:#122139;--ab-panel2:#162a45;--ab-blue:#4f8cff;--ab-cyan:#67d5e8;--ab-text:#f4f7fc;--ab-muted:#b8c6d9;background:var(--ab-bg);color:var(--ab-text)}
+.nc-about *{box-sizing:border-box}
+.nc-about-wrap{width:min(1160px,92%);margin:0 auto}
+.nc-about-hero{padding:76px 0 66px;background:radial-gradient(ellipse at 78% 20%,#1c3d68 0%,transparent 42%),linear-gradient(180deg,#0b1424,#101e31);border-bottom:1px solid #243a57}
+.nc-about-kicker{display:inline-flex;align-items:center;gap:9px;color:#91baff;font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+.nc-about-kicker:before{content:"";width:22px;height:2px;background:var(--ab-cyan)}
+.nc-about-hero h1{max-width:850px;font-size:clamp(36px,5vw,60px);line-height:1.08;letter-spacing:-1.5px;margin:17px 0}
+.nc-about-hero h1 span{color:#79adff}
+.nc-about-lead{max-width:790px;color:var(--ab-muted);font-size:18px;line-height:1.75;margin:0}
+.nc-about-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:26px}
+.nc-about-btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:9px;text-decoration:none;font-weight:800;transition:.2s}
+.nc-about-btn-primary{background:linear-gradient(110deg,#4f8cff,#2870dc);color:#fff;box-shadow:0 9px 25px #276edc35}
+.nc-about-btn-primary:hover{transform:translateY(-3px);box-shadow:0 13px 30px #276edc55}
+.nc-about-btn-secondary{border:1px solid #526985;color:#e7efff;background:#ffffff08}
+.nc-about-section{padding:70px 0;background:#0e192a}
+.nc-about-section.alt{background:#0b1424}
+.nc-about-heading{max-width:760px;margin:0 auto 34px;text-align:center}
+.nc-about-heading h2{font-size:clamp(27px,3.4vw,39px);line-height:1.2;margin:12px 0}
+.nc-about-heading p{color:var(--ab-muted);line-height:1.75;margin:0}
+.nc-about-kicker.center{justify-content:center}
+.nc-about-intro-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;align-items:stretch}
+.nc-about-panel{border:1px solid #29415f;border-radius:17px;padding:29px;background:linear-gradient(145deg,#14243a,#0f1b2d)}
+.nc-about-panel h2,.nc-about-panel h3{margin:0 0 13px}
+.nc-about-panel p{color:var(--ab-muted);font-size:14px;line-height:1.8;margin:0 0 13px}
+.nc-about-panel p:last-child{margin-bottom:0}
+.nc-about-highlight{display:flex;flex-direction:column;justify-content:center;background:linear-gradient(145deg,#173252,#112139);border-color:#3b6597}
+.nc-about-highlight .big-line{font-size:clamp(23px,2.7vw,32px);font-weight:800;line-height:1.25;margin-bottom:12px}
+.nc-about-highlight .small-line{color:#c2d2e7;line-height:1.7;font-size:14px}
+.nc-about-pill-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.nc-about-pill{border:1px solid #3b5678;border-radius:999px;padding:7px 11px;color:#dce9fb;font-size:12px;background:#ffffff08}
+.nc-about-mv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.nc-about-mv{position:relative;overflow:hidden;border:1px solid #29415f;border-radius:17px;padding:28px;background:linear-gradient(145deg,#14243a,#0f1b2d)}
+.nc-about-mv:before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:linear-gradient(90deg,#4f8cff,#67d5e8)}
+.nc-about-mv-icon{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#24436a;color:#9bc2ff;font-size:21px;margin-bottom:17px}
+.nc-about-mv h3{font-size:22px;margin:0 0 11px}
+.nc-about-mv p{color:var(--ab-muted);font-size:14px;line-height:1.75;margin:0 0 14px}
+.nc-about-mv ul{padding-left:19px;margin:0;color:#d5e1f0}
+.nc-about-mv li{font-size:13px;line-height:1.7;margin:7px 0}
+.nc-about-values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.nc-about-value{border:1px solid #263d5b;border-radius:15px;padding:23px;background:linear-gradient(145deg,#14243a,#0f1b2d);transition:.22s}
+.nc-about-value:hover{transform:translateY(-5px);border-color:#548de0;box-shadow:0 16px 32px #0004}
+.nc-about-value-icon{display:grid;place-items:center;width:40px;height:40px;border-radius:11px;background:#24436a;color:#9bc2ff;font-size:19px;margin-bottom:15px}
+.nc-about-value h3{font-size:17px;line-height:1.35;margin:0 0 9px}
+.nc-about-value p{color:var(--ab-muted);font-size:13px;line-height:1.75;margin:0}
+.nc-about-approach{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;counter-reset:abstep}
+.nc-about-step{counter-increment:abstep;border:1px solid #29415f;border-radius:14px;padding:20px;background:#111f34}
+.nc-about-step:before{content:"0" counter(abstep);display:block;color:#83b1ff;font-size:12px;font-weight:900;letter-spacing:1px;margin-bottom:15px}
+.nc-about-step h3{font-size:16px;margin:0 0 8px}
+.nc-about-step p{color:var(--ab-muted);font-size:13px;line-height:1.65;margin:0}
+.nc-about-cta{padding:32px;border:1px solid #315b8a;border-radius:18px;background:linear-gradient(100deg,#142c49,#11243a);display:flex;align-items:center;justify-content:space-between;gap:22px}
+.nc-about-cta h2{font-size:clamp(22px,2.8vw,30px);margin:0 0 8px}
+.nc-about-cta p{color:#c0d0e3;font-size:14px;line-height:1.65;margin:0}
+@media(max-width:850px){.nc-about-intro-grid{grid-template-columns:1fr}.nc-about-values{grid-template-columns:repeat(2,minmax(0,1fr))}.nc-about-approach{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.nc-about-hero{padding:55px 0}.nc-about-section{padding:52px 0}.nc-about-mv-grid,.nc-about-values,.nc-about-approach{grid-template-columns:1fr}.nc-about-cta{align-items:flex-start;flex-direction:column}.nc-about-lead{font-size:16px}}
+</style>
+
 </head>
 <body>
 
@@ -36,142 +95,118 @@
   </div>
 </header>
 
-<!-- PAGE HERO -->
-<!-- HERO -->
-<section class="hero hero-premium" style="height:30vh;">
-  <div class="hero-content">
-    <h1>About Us</h1>
-    <p>Cloud • DevOps • Security • Cost Optimization</p>
-  </div>
-</section>
 
-<!-- ABOUT CONTENT -->
-<section class="section who-we-are">
-  <div class="container">
-    <div class="who-card">
-      <h2>Who We Are</h2>
-      <p>
-        <strong>ncloudxel TECHNOLOGIES</strong> is a cloud and DevOps consulting partner helping small and medium-sized businesses design, migrate, secure, and optimize modern cloud infrastructures. We specialize in AWS, Azure, Google Cloud Platform (GCP), Kubernetes, containerization, and infrastructure automation to build scalable, resilient, and high-performance platforms.
-      </p>
-      <p>
-        Our expertise spans CI/CD pipeline implementation, DevSecOps, cloud security, monitoring, cost optimization, and site reliability engineering (SRE). By aligning cloud strategy with business objectives, we deliver reliable, cost-efficient, and secure cloud-native solutions. With a strong focus on automation, observability, and continuous improvement, we act as a long-term technology partner supporting sustainable growth in an evolving digital ecosystem.
-      </p>
+<main class="nc-about">
+  <section class="nc-about-hero">
+    <div class="nc-about-wrap">
+      <span class="nc-about-kicker">About nCloudxel Technologies</span>
+      <h1>Technology should move your business <span>forward.</span></h1>
+      <p class="nc-about-lead">We help small and medium-sized businesses design, modernize, secure and optimize the cloud and technology platforms they depend on — with practical engineering focused on reliability, efficiency and sustainable growth.</p>
+      <div class="nc-about-actions">
+        <a class="nc-about-btn nc-about-btn-primary" href="/contact/">Talk to our team&nbsp; →</a>
+        <a class="nc-about-btn nc-about-btn-secondary" href="/services/">Explore our services</a>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-
-
-<section class="section mission-vision">
-  <div class="container mission-vision-wrapper">
-
-    <!-- Mission Card -->
-    <div class="mv-card">
-      <div class="mv-icon">🎯</div>
-      <h2>Our Mission</h2>
-
-      <p class="mv-intro">
-        At nCloudxel Technologies, we architect secure, scalable, and intelligent digital infrastructure that empowers organizations to innovate faster, operate efficiently, and scale without limits.
-      </p>
-
-      <ul class="mv-list">
-        <li>Cloud-native and hybrid architectures that are resilient and cost-optimized</li>
-        <li>DevOps and automation practices to accelerate delivery and reduce risk</li>
-        <li>Advanced observability and real-time performance intelligence</li>
-        <li>AI-driven automation for smarter workflows and decision-making</li>
-        <li>Enterprise-grade governance, security, and compliance frameworks</li>
-      </ul>
-
-      <p class="mv-closing">
-        We engineer digital ecosystems that deliver measurable business impact and sustainable growth.
-      </p>
+  <section class="nc-about-section">
+    <div class="nc-about-wrap nc-about-intro-grid">
+      <div class="nc-about-panel">
+        <span class="nc-about-kicker">Who we are</span>
+        <h2 style="font-size:29px;margin-top:13px">A practical partner for modern technology</h2>
+        <p><strong>nCloudxel Technologies</strong> is a cloud and DevOps consulting partner helping small and medium-sized businesses design, migrate, secure and optimize modern cloud infrastructures.</p>
+        <p>Our work spans AWS, Azure, Google Cloud Platform (GCP), Kubernetes, containerization and infrastructure automation. We also support CI/CD implementation, DevSecOps, cloud security, monitoring, cost optimization and site reliability engineering (SRE).</p>
+        <p>We align technology decisions with business objectives, helping teams build platforms that are scalable, resilient, secure and cost-conscious.</p>
+        <div class="nc-about-pill-list">
+          <span class="nc-about-pill">Cloud & Datacenter</span><span class="nc-about-pill">DevOps & Platform</span><span class="nc-about-pill">DevSecOps</span><span class="nc-about-pill">FinOps</span><span class="nc-about-pill">Observability</span><span class="nc-about-pill">AI Architecture</span>
+        </div>
+      </div>
+      <div class="nc-about-panel nc-about-highlight">
+        <div class="big-line">Start with the business challenge. Choose the technology that solves it.</div>
+        <p class="small-line">Whether the priority is cloud cost, release automation, platform reliability or security, our focus is to understand the current environment and identify a sensible path forward.</p>
+      </div>
     </div>
+  </section>
 
-    <!-- Vision Card -->
-    <div class="mv-card">
-      <div class="mv-icon">🌟</div>
-      <h2>Our Vision</h2>
-
-      <p class="mv-intro">
-        To become a globally trusted cloud transformation and automation partner, enabling businesses to evolve into intelligent, cloud-first enterprises.
-      </p>
-
-      <ul class="mv-list">
-        <li>Center of excellence in Cloud Architecture and DevOps</li>
-        <li>Scalable, secure, AI-enabled digital platforms</li>
-        <li>Global standards powered by Indian engineering excellence</li>
-        <li>Long-term strategic partnerships built on measurable value</li>
-        <li>Sustainable digital growth through optimization and automation</li>
-      </ul>
-
-      <p class="mv-closing">
-        We envision intelligent infrastructure, automated operations, and continuous innovation.
-      </p>
+  <section class="nc-about-section alt">
+    <div class="nc-about-wrap">
+      <div class="nc-about-heading">
+        <span class="nc-about-kicker center">Our direction</span>
+        <h2>Built around purposeful technology outcomes</h2>
+        <p>Our mission and vision guide how we approach architecture, engineering and long-term customer relationships.</p>
+      </div>
+      <div class="nc-about-mv-grid">
+        <article class="nc-about-mv">
+          <div class="nc-about-mv-icon" aria-hidden="true">◎</div>
+          <h3>Our Mission</h3>
+          <p>To architect secure, scalable and intelligent digital infrastructure that helps organizations innovate faster, operate efficiently and grow with confidence.</p>
+          <ul>
+            <li>Design resilient and cost-conscious cloud and hybrid architectures</li>
+            <li>Use DevOps and automation to improve delivery and reduce manual effort</li>
+            <li>Improve visibility through observability and performance engineering</li>
+            <li>Apply AI-enabled approaches where they create practical value</li>
+            <li>Build security, governance and compliance into technology decisions</li>
+          </ul>
+        </article>
+        <article class="nc-about-mv">
+          <div class="nc-about-mv-icon" aria-hidden="true">✧</div>
+          <h3>Our Vision</h3>
+          <p>To become a trusted cloud transformation and automation partner, enabling businesses to evolve into intelligent, cloud-first enterprises.</p>
+          <ul>
+            <li>Build a strong centre of excellence in cloud architecture and DevOps</li>
+            <li>Enable scalable, secure and AI-ready digital platforms</li>
+            <li>Apply global engineering practices with an agile delivery mindset</li>
+            <li>Develop long-term partnerships focused on measurable value</li>
+            <li>Support sustainable growth through optimization and automation</li>
+          </ul>
+        </article>
+      </div>
     </div>
+  </section>
 
-  </div>
-</section>
-
-
-<section class="section core-values">
-  <div class="container">
-    <h2 class="section-title">Our Core Values</h2>
-
-    <div class="core-grid">
-
-      <div class="core-card">
-        <div class="core-icon">🔒</div>
-        <h3>Security & Governance First</h3>
-        <p>
-          Security is embedded into every architecture we design. We implement zero-trust principles, compliance-aligned frameworks, DevSecOps practices, and proactive risk management to ensure enterprise-grade protection across cloud environments.
-        </p>
+  <section class="nc-about-section">
+    <div class="nc-about-wrap">
+      <div class="nc-about-heading">
+        <span class="nc-about-kicker center">What guides our work</span>
+        <h2>Principles behind every engagement</h2>
+        <p>These values shape how we assess challenges, recommend solutions and support technology teams.</p>
       </div>
-
-      <div class="core-card">
-        <div class="core-icon">💰</div>
-        <h3>Financial Accountability (FinOps)</h3>
-        <p>
-          We believe cloud spending must directly align with business value. Through continuous cost monitoring, optimization strategies, and financial governance models, we help organizations maximize ROI while maintaining performance and scalability.
-        </p>
+      <div class="nc-about-values">
+        <article class="nc-about-value"><div class="nc-about-value-icon">⌑</div><h3>Security & Governance First</h3><p>Consider identity, access, workload protection, governance and risk as part of the architecture — not as an afterthought.</p></article>
+        <article class="nc-about-value"><div class="nc-about-value-icon">₹</div><h3>Financial Accountability</h3><p>Connect cloud spending to business value through cost visibility, ongoing optimization and practical financial governance.</p></article>
+        <article class="nc-about-value"><div class="nc-about-value-icon">◉</div><h3>Reliability & Performance</h3><p>Use SRE principles, automation and observability to improve service health and operational understanding.</p></article>
+        <article class="nc-about-value"><div class="nc-about-value-icon">↗</div><h3>Long-Term Partnership</h3><p>Focus on useful guidance, clear communication and continuous improvement rather than one-off technology changes.</p></article>
+        <article class="nc-about-value"><div class="nc-about-value-icon">⚙</div><h3>Innovation & Automation</h3><p>Apply cloud-native engineering, automation and AI-enabled workflows where they can reduce effort or improve outcomes.</p></article>
+        <article class="nc-about-value"><div class="nc-about-value-icon">◇</div><h3>Global Standards, Indian Excellence</h3><p>Bring disciplined engineering practices and global technology standards to practical, agile delivery.</p></article>
       </div>
-
-      <div class="core-card">
-        <div class="core-icon">⚡</div>
-        <h3>Reliability & Performance Engineering</h3>
-        <p>
-          We design highly available, fault-tolerant, and production-ready systems. Leveraging SRE principles, automation, and observability, we ensure consistent uptime, performance stability, and operational excellence.
-        </p>
-      </div>
-
-      <div class="core-card">
-        <div class="core-icon">🤝</div>
-        <h3>Long-Term Partnership</h3>
-        <p>
-          We act as strategic technology partners, not short-term vendors. Our focus is on sustainable digital transformation, continuous improvement, and measurable business outcomes.
-        </p>
-      </div>
-
-      <div class="core-card">
-        <div class="core-icon">🚀</div>
-        <h3>Innovation & Automation</h3>
-        <p>
-          We embrace automation, AI-driven workflows, and cloud-native innovation to help businesses accelerate growth, reduce manual effort, and stay competitive in evolving markets.
-        </p>
-      </div>
-
-      <div class="core-card">
-        <div class="core-icon">🌍</div>
-        <h3>Global Standards, Indian Excellence</h3>
-        <p>
-          We combine global best practices in cloud architecture and DevOps with disciplined engineering execution, delivering enterprise-quality solutions with agility and cost efficiency.
-        </p>
-      </div>
-
     </div>
-  </div>
-</section>
+  </section>
 
+  <section class="nc-about-section alt">
+    <div class="nc-about-wrap">
+      <div class="nc-about-heading">
+        <span class="nc-about-kicker center">How we work</span>
+        <h2>A clear path from challenge to action</h2>
+        <p>We keep the engagement focused on understanding your environment and agreeing on practical next steps.</p>
+      </div>
+      <div class="nc-about-approach">
+        <article class="nc-about-step"><h3>Understand</h3><p>Discuss your business goals, current setup, constraints and technology pain points.</p></article>
+        <article class="nc-about-step"><h3>Assess</h3><p>Review relevant architecture, operations, security, reliability or cost considerations.</p></article>
+        <article class="nc-about-step"><h3>Recommend</h3><p>Prioritize practical improvements and explain the options, dependencies and trade-offs.</p></article>
+        <article class="nc-about-step"><h3>Improve</h3><p>Agree on the next steps and support implementation or knowledge transfer as required.</p></article>
+      </div>
+    </div>
+  </section>
 
+  <section class="nc-about-section">
+    <div class="nc-about-wrap">
+      <div class="nc-about-cta">
+        <div><h2>Have a technology challenge to solve?</h2><p>Tell us what you are trying to improve. Let's discuss a practical starting point for your cloud, DevOps, security or reliability needs.</p></div>
+        <a href="/contact/" class="nc-about-btn nc-about-btn-primary">Start a conversation&nbsp; →</a>
+      </div>
+    </div>
+  </section>
+</main>
 
 <!-- FOOTER -->
 <footer class="footer">
