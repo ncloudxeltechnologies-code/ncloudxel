@@ -11,6 +11,56 @@
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon/favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/favicon/apple-touch-icon.png">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{--nc-blue:#4f8cff;--nc-muted:#b8c6d9}
+.nc-home,.nc-section,.nc-trust{background:#0b1424;color:#f4f7fc}
+.nc-home{padding:72px 0;background:linear-gradient(180deg,#0b1424,#101e31)}
+.nc-wrap{width:min(1160px,92%);margin:auto}
+.nc-eyebrow{color:#8fb8ff;font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}
+.nc-hero h1{max-width:900px;font-size:clamp(36px,5vw,62px);line-height:1.08;margin:18px 0}
+.nc-hero h1 span{color:#75a9ff}
+.nc-hero-copy{max-width:760px;color:var(--nc-muted);font-size:18px;line-height:1.75}
+.nc-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:26px}
+.nc-btn{display:inline-flex;padding:14px 20px;border-radius:9px;text-decoration:none;font-weight:800}
+.nc-btn-primary{background:linear-gradient(110deg,#4f8cff,#2870dc);color:white}
+.nc-btn-secondary{border:1px solid #526985;color:#e7efff}
+.nc-proof-row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:42px}
+.nc-proof{border:1px solid #263c58;background:#101e31;border-radius:12px;padding:16px}
+.nc-proof strong{display:block;margin-bottom:5px}.nc-proof span{font-size:12px;color:#aebed2;line-height:1.5}
+.nc-section{padding:72px 0;background:#0e192a}
+.nc-section-head{text-align:center;max-width:760px;margin:0 auto 34px}
+.nc-section-head h2{font-size:clamp(28px,3.5vw,40px);margin:12px 0}
+.nc-section-head p{color:var(--nc-muted);line-height:1.7}
+.nc-service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.nc-service{display:flex;flex-direction:column;min-height:245px;padding:24px;border:1px solid #263d5b;border-radius:16px;background:linear-gradient(145deg,#14243a,#0f1b2d);color:inherit;text-decoration:none;transition:.22s}
+.nc-service:before{content:"";height:3px;background:linear-gradient(90deg,#4f8cff,#67d5e8);margin:-24px -24px 20px;opacity:0;transition:.2s}
+.nc-service:hover{transform:translateY(-6px);border-color:#548de0;box-shadow:0 18px 38px #0005}
+.nc-service:hover:before{opacity:1}
+.nc-service-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#24436a;color:#91bbff;font-size:21px;margin-bottom:17px}
+.nc-service h3{font-size:20px;line-height:1.3;margin:0 0 10px}
+.nc-service p{font-size:14px;line-height:1.7;color:#b6c5d8;margin:0 0 16px}
+.nc-link{margin-top:auto;color:#83b1ff;font-weight:800;font-size:13px}
+.nc-featured{border-color:#477fc8;background:linear-gradient(145deg,#172d49,#101d30)}
+.nc-offer{margin-top:26px;padding:23px 26px;border:1px solid #315b8a;border-radius:16px;background:#142c49;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.nc-offer h3{margin:0 0 7px}.nc-offer p{margin:0;color:#b9c9dc;line-height:1.6;font-size:14px}
+.nc-challenge{background:#101e31;border:1px solid #2a4567;border-radius:18px;padding:28px;margin-top:60px}
+.nc-challenge h2{font-size:clamp(25px,3vw,34px);margin:8px 0}
+.nc-challenge>p{color:var(--nc-muted);line-height:1.6}
+.nc-choice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin:22px 0}
+.nc-choice{border:1px solid #38516f;border-radius:10px;padding:14px;background:#14243a;color:#eaf1fc;text-align:left;font:inherit;font-size:14px;cursor:pointer}
+.nc-choice:hover,.nc-choice[aria-pressed=true]{border-color:#70a5ff;background:#1b3555}
+.nc-result{display:none;border-radius:12px;background:#172e4b;padding:18px;margin-top:12px}
+.nc-result.is-active{display:block}.nc-result p{color:#c3d2e5;line-height:1.6}
+.nc-result a{color:#8db8ff;font-weight:800;text-decoration:none}
+.nc-trust{padding:45px 0}
+.nc-trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.nc-trust-item{border-left:2px solid #4f8cff;padding:6px 16px}
+.nc-trust-item strong{display:block;margin-bottom:6px}.nc-trust-item span{font-size:13px;line-height:1.6;color:#aebed2}
+@media(max-width:850px){.nc-service-grid{grid-template-columns:repeat(2,1fr)}.nc-proof-row{grid-template-columns:repeat(2,1fr)}.nc-choice-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.nc-home,.nc-section{padding:52px 0}.nc-service-grid,.nc-choice-grid,.nc-trust-grid{grid-template-columns:1fr}.nc-offer{align-items:flex-start;flex-direction:column}.nc-hero-copy{font-size:16px}.nc-service{min-height:unset}}
+</style>
+
 </head>
 
 <body>
@@ -39,203 +89,79 @@
 
   </div>
 </header>
-<section class="trust-strip">
-  <div class="container">
-   <div class="stats-row">
-
-  <div class="stat-item">
-    <div class="stat-number counter" data-target="16" data-suffix="+">0</div>
-    <div class="stat-label">Founder led -Industry Experience</div>
-  </div>
-
-  <div class="stat-item">
-    <div class="stat-number counter" data-target="99.9" data-suffix="%">0</div>
-    <div class="stat-label">Platform availability </div>
-  </div>
-
-  <div class="stat-item">
-    <div class="stat-number counter" data-target="99.9" data-suffix="%">0</div>
-    <div class="stat-label">Uptime Achieved</div>
-  </div>
-
-  <div class="stat-item">
-    <div class="stat-number counter" data-target="30" data-suffix="%">0</div>
-    <div class="stat-label">Avg Cost Optimization</div>
-  </div>
-
-</div>
-  </div>
-</section>
+<section class="nc-trust"><div class="nc-wrap nc-trust-grid">
+<div class="nc-trust-item"><strong>16+ years of industry experience</strong><span>Founder-led technology experience across infrastructure and enterprise platforms.</span></div>
+<div class="nc-trust-item"><strong>Architecture before tools</strong><span>Recommendations shaped around workloads, operating models and business priorities.</span></div>
+<div class="nc-trust-item"><strong>Remote-first engagement</strong><span>Focused assessments and delivery support for distributed teams.</span></div>
+</div></section>
 
 
 </div>
 
 
 
-<!-- HERO -->
-<section class="hero hero-image">
-  <div class="hero-content">
-   <h1>
-  Build Fast.
-  <span id="rotating-text"></span>
-</h1>
+<section class="nc-home nc-hero"><div class="nc-wrap">
+<span class="nc-eyebrow">CLOUD • DEVOPS • SECURITY • FINOPS • AI</span>
+<h1>Make your technology work <span>smarter, safer and faster.</span></h1>
+<p class="nc-hero-copy">nCloudxel helps startups and growing businesses improve cloud efficiency, automate software delivery, strengthen security and build reliable platforms. Get practical engineering support shaped around your real technology challenges.</p>
+<div class="nc-actions">
+<a href="https://calendly.com/ncloudxel-info/30min" class="nc-btn nc-btn-primary">Book a free initial consultation →</a>
+<a href="#find-solution" class="nc-btn nc-btn-secondary">Find the right solution</a>
+</div>
+<div class="nc-proof-row">
+<div class="nc-proof"><strong>Control cloud spend</strong><span>Find waste and improve cost visibility.</span></div>
+<div class="nc-proof"><strong>Release with confidence</strong><span>Automate delivery and infrastructure.</span></div>
+<div class="nc-proof"><strong>Improve reliability</strong><span>See issues earlier with observability.</span></div>
+<div class="nc-proof"><strong>Build in security</strong><span>Reduce risk across cloud and pipelines.</span></div>
+</div></div></section>
+<section class="nc-section" id="services"><div class="nc-wrap">
+<div class="nc-section-head"><span class="nc-eyebrow">How we help</span><h2>Technology challenges. Practical solutions.</h2>
+<p>Start with the problem you need to solve. We’ll help identify the right next step without overcomplicating the solution.</p></div>
+<div class="nc-service-grid">
+<a href="/finops/" class="nc-service nc-featured"><span class="nc-service-icon">₹</span><h3>Reduce cloud costs</h3><p>Understand where cloud spend goes, identify waste and establish practical cost controls across your environment.</p><span class="nc-link">Explore FinOps assessment →</span></a>
+<a href="/devops/" class="nc-service"><span class="nc-service-icon">⚙</span><h3>Accelerate software delivery</h3><p>Build CI/CD pipelines, infrastructure as code and automation that help teams release more consistently.</p><span class="nc-link">Explore DevOps engineering →</span></a>
+<a href="/observability/" class="nc-service"><span class="nc-service-icon">◉</span><h3>Improve application reliability</h3><p>Connect metrics, logs, traces and alerts to detect issues and understand service health.</p><span class="nc-link">Explore observability →</span></a>
+<a href="/network-security/" class="nc-service"><span class="nc-service-icon">盾</span><h3>Strengthen cloud security</h3><p>Review identity, network controls, workload protection and security operations to reduce avoidable exposure.</p><span class="nc-link">Explore cloud security →</span></a>
+<a href="/cloud-datacenter/" class="nc-service"><span class="nc-service-icon">☁</span><h3>Modernize cloud & datacenter</h3><p>Plan and improve AWS, Azure, GCP, VMware and OpenStack environments with resilient architecture.</p><span class="nc-link">Explore cloud consulting →</span></a>
+<a href="/kubernetes/" class="nc-service"><span class="nc-service-icon">▦</span><h3>Build better platforms</h3><p>Design Kubernetes and container platforms with GitOps, automation, governance and operational clarity.</p><span class="nc-link">Explore platform engineering →</span></a>
+<a href="/ai/" class="nc-service"><span class="nc-service-icon">✧</span><h3>Move AI ideas into production</h3><p>Explore LLM, RAG and agent-based solutions with secure, scalable and cost-aware cloud foundations.</p><span class="nc-link">Explore AI architecture →</span></a>
+<a href="/disaster-recovery/" class="nc-service"><span class="nc-service-icon">↻</span><h3>Plan for continuity</h3><p>Improve backup, recovery, high availability and failover readiness for important business services.</p><span class="nc-link">Explore resilience solutions →</span></a>
+<a href="/network/" class="nc-service"><span class="nc-service-icon">⌘</span><h3>Connect cloud & enterprise networks</h3><p>Design secure hybrid connectivity, segmentation and network architecture for distributed environments.</p><span class="nc-link">Explore network architecture →</span></a>
+</div>
+<div class="nc-offer"><div><h3>Start with clarity, not a commitment.</h3><p>Book an initial conversation about your current setup, pain points and possible next steps.</p></div><a href="https://calendly.com/ncloudxel-info/30min" class="nc-btn nc-btn-primary">Discuss your challenge →</a></div>
+<div class="nc-challenge" id="find-solution"><span class="nc-eyebrow">Not sure what you need?</span><h2>What is your biggest technology challenge?</h2>
+<p>Choose the statement closest to your situation. We’ll suggest a useful starting point.</p>
+<div class="nc-choice-grid">
+<button class="nc-choice" type="button" data-solution="cost" aria-pressed="false">My cloud bill is too high</button>
+<button class="nc-choice" type="button" data-solution="delivery" aria-pressed="false">Deployments are slow or manual</button>
+<button class="nc-choice" type="button" data-solution="visibility" aria-pressed="false">I cannot see what is failing</button>
+<button class="nc-choice" type="button" data-solution="security" aria-pressed="false">I need stronger cloud security</button>
+<button class="nc-choice" type="button" data-solution="modernize" aria-pressed="false">My infrastructure needs modernization</button>
+<button class="nc-choice" type="button" data-solution="ai" aria-pressed="false">I want to take an AI use case to production</button>
+</div><div class="nc-result" id="ncSolutionResult" aria-live="polite"><strong id="ncSolutionTitle"></strong><p id="ncSolutionText"></p><a id="ncSolutionLink" href="/contact/">Explore this solution →</a></div>
+</div></div></section>
+<script>
+(function(){
+const data={
+cost:["Start with a Cloud Cost & FinOps Assessment","Review usage, cost drivers, idle resources and allocation visibility before deciding what to optimize.","/finops/"],
+delivery:["Start with a DevOps & CI/CD Review","Map the current release process and identify opportunities for pipeline automation and infrastructure as code.","/devops/"],
+visibility:["Start with an Observability Review","Review metrics, logs, traces, dashboards and alerting to identify gaps in service visibility.","/observability/"],
+security:["Start with a Cloud Security Review","Assess identity, network exposure, workload controls and security monitoring priorities.","/network-security/"],
+modernize:["Start with a Cloud & Datacenter Architecture Review","Review the current platform, dependencies, resilience needs and modernization options.","/cloud-datacenter/"],
+ai:["Start with an AI Architecture Discovery","Clarify the use case, data needs, security boundaries, model approach and production operating model.","/ai/"]
+};
+document.querySelectorAll(".nc-choice").forEach(b=>b.addEventListener("click",()=>{
+document.querySelectorAll(".nc-choice").forEach(x=>x.setAttribute("aria-pressed","false"));
+b.setAttribute("aria-pressed","true");const d=data[b.dataset.solution];
+document.getElementById("ncSolutionTitle").textContent=d[0];
+document.getElementById("ncSolutionText").textContent=d[1];
+document.getElementById("ncSolutionLink").href=d[2];
+document.getElementById("ncSolutionResult").classList.add("is-active");
+}));
+})();
+</script>
 
-    <p>
-ncloudxel is a premium Cloud, DevOps, and AI engineering partner for startups and growth-stage companies.
-We design, secure, and scale cloud-native and AI-powered systems with production-grade reliability, intelligent automation, and cost-optimized architecture
-    </p>
-    
-    <div class="hero-actions">
-      <a href="https://calendly.com/ncloudxel-info/30min?back=1&month=2026-02" class="btn-primary">Book 30 mins Consultation with Requirements</a>
-    </div>
-  </div>
-</section>
-<!-- EXPERTISE -->
- <section class="section light">
-  <div class="container">
-    <h2 class="section-title">Our Core Services</h2>
 
-    <div class="cards services-grid">
-
-      <a href="cloud-datacenter/" class="service-card-link">
-        <div class="service-card">
-          <h2>Cloud & Datacenter Consulting</h2>
-          <p>
-            Design, migrate, and modernize infrastructure across AWS, Azure, GCP,
-            VMware, and OpenStack with scalability and security built in.
-          </p>
-        </div>
-      </a>
-
-      <a href="devops/" class="service-card-link">
-        <div class="service-card">
-          <h2>DevOps & Platform Engineering</h2>
-          <p>
-            CI/CD pipelines, infrastructure as code, automation, and SRE practices
-            to accelerate software delivery with reliability.
-          </p>
-        </div>
-      </a>
-
-      <a href="devsecops/" class="service-card-link">
-        <div class="service-card">
-          <h2>DevSecOps & Cloud Security</h2>
-          <p>
-            Shift-left security with secure pipelines, secrets management,
-            vulnerability scanning, and compliance automation.
-          </p>
-        </div>
-      </a>
-
-      <a href="kubernetes/" class="service-card-link">
-        <div class="service-card">
-          <h2>Kubernetes & Containers</h2>
-          <p>
-            Enterprise-grade Kubernetes platforms, GitOps workflows, Helm charts,
-            and cost-optimized container orchestration.
-          </p>
-        </div>
-      </a>
-
-      <a href="finops/" class="service-card-link offer-trigger" data-offer="finops">
-        <div class="service-card">
-          <h2>FinOps & Cost Optimization</h2>
-          <p>
-            Gain visibility, governance, and cost control across multi-cloud
-            environments to reduce unnecessary cloud spend.
-          </p>
-        </div>
-      </a>
-
-      <a href="observability/" class="service-card-link offer-trigger" data-offer="observability">
-        <div class="service-card">
-          <h2>Observability & Reliability</h2>
-          <p>
-            End-to-end monitoring, logging, and alerting using Prometheus, Grafana,
-            and ELK to ensure high availability.
-          </p>
-        </div>
-      </a>
-      <a href="ai/" class="service-card-link">
-		  <div class="service-card">
-			<h2>AI Enablement & Architecture</h2>
-			<p>
-			  Design and deploy production-grade AI systems using LLMs, RAG pipelines, 
-			  and agent-based workflows with scalable, cost-efficient cloud infrastructure.
-			</p>
-		  </div>
-	  <a href="disaster-recovery/" class="service-card-link">
-		  <div class="service-card">
-			<h2>Disaster Recovery, HA & Business Continuity</h2>
-			<p>
-			  Design resilient infrastructure with disaster recovery planning,
-			  high availability architecture, backup and restoration strategies,
-			  failover automation, and business continuity solutions to keep
-			  critical services running during disruptions.
-			</p>
-		  </div>
-	</a>
-	<a href="/network/" class="service-card-link">
-		  <div class="service-card">
-			<h2>Network Architecture & Connectivity</h2>
-			<p>
-			  Design secure cloud and hybrid networks with AWS VPC,
-			  Transit Gateway, VPC Peering, Direct Connect, Site-to-Site
-			  VPN, PrivateLink and advanced network security.
-			</p>
-		  </div>
-	</a>
-	</a>
-	<a href="/network-security/" class="service-card-link">
-  <div class="service-card">
-    <h2>Cybersecurity & Cloud Security</h2>
-    <p>
-      Protect cloud infrastructure, applications and enterprise
-      workloads with Zero Trust security, IAM, threat detection,
-      security monitoring, vulnerability management, data protection
-      and cloud security governance.
-    </p>
-  </div>
-</a>
-
-		</div>
-	  </div>
-</section>
-
-<!-- WHY CHOOSE US -->
-<section class="section">
-  <div class="container">
-    <h2 class="section-title">Why ncloudxel TECHNOLOGIES</h2>
-
-    <div class="cards">
-
-      <div class="card">
-        <h3>Outcome-Driven Delivery</h3>
-        <p>
-          We focus on measurable results — faster deployments, reduced downtime,
-          and optimized cloud spend.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>Security by Design</h3>
-        <p>
-          Security and compliance are embedded into every architecture and
-          pipeline, not added later.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>Long-Term Partnership</h3>
-        <p>
-          We work as an extension of your team, ensuring reliability,
-          transparency, and continuous improvement.
-        </p>
-      </div>
-
-    </div>
-  </div>
-</section>
 
 <script>
   let count = 1;
@@ -254,12 +180,10 @@ We design, secure, and scale cloud-native and AI-powered systems with production
   }
 </script>
 
-<section class="cta-strip">
-  <div class="container">
-    <h2>Ready to Modernize Your Cloud?</h2>
-    <p>Let’s discuss your challenges and design the right solution.</p>
-  </div>
-</section>
+<section class="cta-strip"><div class="container">
+<h2>Have a cloud, DevOps or reliability challenge?</h2><p>Tell us what is slowing your team down. We’ll discuss a practical way forward.</p>
+<p><a href="https://calendly.com/ncloudxel-info/30min" class="btn-primary">Book an initial consultation</a></p>
+</div></section>
 
 <!-- FOOTER -->
 <footer class="footer">
@@ -336,44 +260,6 @@ We design, secure, and scale cloud-native and AI-powered systems with production
 </footer>
 
 <script>
-const counters = document.querySelectorAll('.counter');
-let counterStarted = false;
-
-function animateCounters() {
-  counters.forEach(counter => {
-    const target = parseFloat(counter.dataset.target);
-    const suffix = counter.dataset.suffix || '';
-    let count = 0;
-
-    const speed = target > 50 ? 20 : 40; // smoother for small numbers
-
-    const updateCount = () => {
-      count += target / 120;
-
-      if (count < target) {
-        counter.textContent = count.toFixed(target % 1 === 0 ? 0 : 1) + suffix;
-        requestAnimationFrame(updateCount);
-      } else {
-        counter.textContent = target + suffix;
-      }
-    };
-
-    updateCount();
-  });
-}
-
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting && !counterStarted) {
-      counterStarted = true;
-      animateCounters();
-    }
-  });
-}, { threshold: 0.4 });
-
-observer.observe(document.querySelector('.trust-strip'));
-</script>
-<script>
 const animated = document.querySelectorAll('.card, .section-title');
 
 const animObserver = new IntersectionObserver(entries => {
@@ -391,31 +277,6 @@ animated.forEach(el => {
 </script>
 <script>
 
-</script>
-<script>
-const phrases = [
-  "Scale Securely.",
-  "Deploy Faster.",
-  "Optimize Cloud Costs.",
-  "Automate Everything.",
-  "Secure by Design."
-];
-
-let i = 0;
-const rotatingText = document.getElementById("rotating-text");
-
-function changeText() {
-  rotatingText.style.opacity = 0;
-
-  setTimeout(() => {
-    rotatingText.textContent = phrases[i];
-    rotatingText.style.opacity = 1;
-    i = (i + 1) % phrases.length;
-  }, 400);
-}
-
-rotatingText.textContent = phrases[0];
-setInterval(changeText, 2500);
 </script>
 <script>
   window.addEventListener("scroll", function () {
@@ -456,102 +317,6 @@ document.querySelectorAll(".nav-menu a").forEach(link => {
   link.addEventListener("click", () => {
     menu.classList.remove("active");
   });
-});
-</script>
-
-<!-- LIMITED-TIME FINOPS / OBSERVABILITY OFFER -->
-<div id="launchOfferPopup" class="launch-offer-popup"
-     aria-hidden="true">
-  <div class="launch-offer-backdrop" data-close-offer></div>
-
-  <section class="launch-offer-dialog" role="dialog"
-           aria-modal="true" aria-labelledby="launchOfferTitle"
-           aria-describedby="launchOfferDescription">
-    <button type="button" class="launch-offer-close"
-            id="closeLaunchOffer" aria-label="Close offer">&times;</button>
-
-    <span class="launch-offer-eyebrow">EXCLUSIVE LAUNCH OFFER</span>
-    <h2 id="launchOfferTitle">A special offer for your cloud journey</h2>
-    <div class="launch-offer-discount">SAVE UP TO <strong>30%</strong></div>
-    <h3>Limited-Time Launch Pricing</h3>
-    <p id="launchOfferDescription">
-      Explore special launch pricing on AWS Cost Optimization and
-      Observability services from nCloudxel Technologies.
-    </p>
-    <a class="launch-offer-claim" id="claimLaunchOffer"
-       href="/finops/?offer=launch30">
-      Claim My Offer
-      <span aria-hidden="true">&rarr;</span>
-    </a>
-    <p class="launch-offer-note">
-      Offer subject to service scope and eligibility. Contact us for details.
-    </p>
-  </section>
-</div>
-
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-  const popup = document.getElementById("launchOfferPopup");
-  const closeButton = document.getElementById("closeLaunchOffer");
-  const claimButton = document.getElementById("claimLaunchOffer");
-  const triggers = document.querySelectorAll(".offer-trigger");
-  const storageKey = "ncloudxelLaunchOfferShown";
-
-  if (!popup || !triggers.length) return;
-
-  let activeTrigger = null;
-
-  function openOffer(event, trigger) {
-
-    if (event && event.type === "click") {
-      event.preventDefault();
-    }
-
-    activeTrigger = trigger;
-    sessionStorage.setItem(storageKey, "yes");
-    popup.classList.add("is-visible");
-    popup.setAttribute("aria-hidden", "false");
-    document.body.classList.add("offer-popup-open");
-
-    if (closeButton) closeButton.focus();
-  }
-
-  function closeOffer() {
-    popup.classList.remove("is-visible");
-    popup.setAttribute("aria-hidden", "true");
-    document.body.classList.remove("offer-popup-open");
-
-    if (activeTrigger) activeTrigger.focus();
-  }
-
-  triggers.forEach(function (trigger) {
-    trigger.addEventListener("mouseenter", function (event) {
-      openOffer(event, trigger);
-    });
-
-    trigger.addEventListener("click", function (event) {
-      openOffer(event, trigger);
-    });
-  });
-
-  if (closeButton) closeButton.addEventListener("click", closeOffer);
-
-  popup.querySelectorAll("[data-close-offer]").forEach(function (element) {
-    element.addEventListener("click", closeOffer);
-  });
-
-  document.addEventListener("keydown", function (event) {
-    if (event.key === "Escape" && popup.classList.contains("is-visible")) {
-      closeOffer();
-    }
-  });
-
-  // The claim link intentionally leads to the FinOps packages page.
-  if (claimButton) {
-    claimButton.addEventListener("click", function () {
-      window.location.href = "/finops/?offer=launch30";
-    });
-  }
 });
 </script>
 
