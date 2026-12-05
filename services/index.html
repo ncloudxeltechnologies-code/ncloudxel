@@ -2,296 +2,203 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Services | ncloudxel Technologies</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="/assets/css/services-style.css">
+  <meta name="description" content="Explore nCloudxel cloud, DevOps, security, FinOps and observability services. Practical technology solutions to help businesses operate securely, reliably and efficiently.">
+  <title>Cloud, DevOps & Security Services | nCloudxel Technologies</title>
+  <style>
+    :root{--navy:#081426;--navy2:#0d1d34;--panel:#122640;--blue:#5798ff;--cyan:#69d4ef;--ink:#13243a;--muted:#607086;--line:#dce5ef;--pale:#f3f7fc;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);line-height:1.65;background:#fff}
+    a{text-decoration:none;color:inherit}.container{width:min(1160px,calc(100% - 40px));margin:auto}
+    .site-header{position:sticky;top:0;z-index:20;background:rgba(7,19,36,.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.1)}
+    .header-inner{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .logo{display:flex;flex-direction:column;color:#fff;line-height:1}.logo strong{font-size:27px;letter-spacing:-1.3px}.logo span{font-size:10px;letter-spacing:3px;color:#91b9ed;margin-top:6px}
+    .nav{display:flex;align-items:center;gap:25px;color:#dce8f8;font-size:14px}.nav a:hover,.nav a[aria-current=page]{color:#78b5ff}.nav .nav-cta{background:linear-gradient(110deg,#397fe4,#59a5ff);color:white;padding:11px 17px;border-radius:8px;font-weight:700}
+    .menu-toggle{display:none;background:transparent;border:1px solid #46617f;color:white;border-radius:8px;padding:8px 12px;font-size:20px}
+    .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 82% 20%,rgba(67,142,237,.23),transparent 30%),linear-gradient(120deg,#071426,#102b4b 70%,#0c1c32);color:#fff;padding:76px 0 70px}
+    .hero:after{content:"";position:absolute;width:380px;height:380px;border:1px solid rgba(118,180,255,.13);border-radius:50%;right:-120px;bottom:-260px;box-shadow:0 0 0 35px rgba(118,180,255,.035),0 0 0 75px rgba(118,180,255,.025)}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:#9bc7ff;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:800}
+    .eyebrow:before{content:"";width:23px;height:2px;background:var(--blue)}
+    h1{font-size:clamp(36px,5vw,58px);line-height:1.12;letter-spacing:-1.8px;max-width:800px;margin:17px 0}
+    .hero p{font-size:18px;color:#c4d4e8;max-width:720px;margin:0 0 27px}
+    .actions{display:flex;flex-wrap:wrap;gap:13px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:8px;font-weight:750;font-size:14px;transition:.2s}
+    .btn-primary{background:linear-gradient(110deg,#397fe4,#59a5ff);color:white;box-shadow:0 8px 22px rgba(39,111,213,.22)}.btn-primary:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    .btn-outline{border:1px solid rgba(205,226,255,.4);color:white}.btn-outline:hover{background:rgba(255,255,255,.08)}
+    .trust-strip{background:#0b1a2e;color:#b9cbe0;border-top:1px solid rgba(255,255,255,.08);padding:15px 0;font-size:13px}
+    .trust-inner{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 30px}.trust-inner span:before{content:"✓";color:#70c9e7;font-weight:900;margin-right:8px}
+    .section{padding:72px 0}.section-soft{background:var(--pale)}.section-head{text-align:center;max-width:760px;margin:0 auto 36px}.section-head .eyebrow{color:#397bd0}.section-head h2{font-size:clamp(27px,3.5vw,38px);letter-spacing:-.8px;line-height:1.2;margin:12px 0}.section-head p{color:var(--muted);margin:0}
+    .service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+    .service-card{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:15px;padding:25px;min-height:280px;box-shadow:0 8px 24px rgba(20,48,82,.045);transition:transform .22s,box-shadow .22s,border-color .22s}
+    .service-card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(20,48,82,.11);border-color:#a9cafa}
+    .icon{width:47px;height:47px;display:grid;place-items:center;border-radius:12px;background:#eaf3ff;color:#286dc4;font-size:23px;margin-bottom:17px}
+    .service-card h3{font-size:19px;line-height:1.3;margin:0 0 10px;color:#10243d}.service-card p{font-size:14px;color:#617187;margin:0 0 17px}
+    .service-card ul{padding-left:18px;margin:0 0 18px;color:#52657d;font-size:13px}.service-card li{margin:4px 0}
+    .card-link{margin-top:auto;color:#2672ce;font-size:13px;font-weight:800}.card-link span{display:inline-block;transition:transform .2s}.service-card:hover .card-link span{transform:translateX(4px)}
+    .outcome-band{background:linear-gradient(110deg,#0b1c32,#12375f);color:white;border-radius:18px;padding:34px;display:grid;grid-template-columns:1.2fr 1fr;gap:25px;align-items:center}
+    .outcome-band h2{font-size:27px;line-height:1.2;margin:0 0 10px}.outcome-band p{color:#c2d3e7;margin:0;font-size:14px}
+    .outcome-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.outcome-list div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:9px;padding:12px;font-size:13px;color:#e2edfb}
+    .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.process-step{padding:22px;border:1px solid var(--line);border-radius:13px;background:#fff}.step-no{font-size:12px;font-weight:900;color:#397bd0;letter-spacing:1px}.process-step h3{margin:8px 0 5px;font-size:17px}.process-step p{font-size:13px;color:var(--muted);margin:0}
+    .cta{background:linear-gradient(115deg,#071426,#14385f);color:white;text-align:center;padding:58px 20px}.cta h2{font-size:clamp(27px,3.5vw,37px);margin:0 0 10px}.cta p{color:#c4d4e8;max-width:650px;margin:0 auto 23px}
+    footer{background:#061120;color:#c4d1e1;padding:45px 0 18px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px}.footer-brand strong{font-size:22px;color:#fff}.footer-brand p,.footer-col a{font-size:13px;color:#9fb1c7}.footer-col h4{color:white;margin:0 0 12px;font-size:14px}.footer-col a{display:block;margin:7px 0}.footer-col a:hover{color:#72b2ff}.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:30px;padding-top:16px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:12px;color:#8295ad}
+    @media(max-width:900px){.nav{gap:14px;font-size:13px}.service-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:700px){.header-inner{min-height:68px}.menu-toggle{display:block}.nav{display:none;position:absolute;left:0;right:0;top:68px;background:#09182b;padding:18px 22px 22px;flex-direction:column;align-items:stretch;gap:15px;border-top:1px solid rgba(255,255,255,.1)}.nav.active{display:flex}.nav .nav-cta{text-align:center}.hero{padding:58px 0}.hero p{font-size:16px}.section{padding:54px 0}.service-grid,.process-grid{grid-template-columns:1fr}.service-card{min-height:0}.outcome-band{grid-template-columns:1fr;padding:25px}.footer-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:430px){.container{width:min(100% - 30px,1160px)}.outcome-list{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.actions .btn{width:100%}}
+  </style>
 </head>
 <body>
-
-<!-- HEADER -->
-<!-- TOP CONTACT BAR -->
-
-<header class="premium-header">
+<header class="site-header">
   <div class="container header-inner">
-
-    <div class="site-logo">
-      <span class="brand-main">ncloudxel</span>
-      <span class="brand-sub">TECHNOLOGIES</span>
-    </div>
-	
-     <nav class="nav-links" aria-label="Main navigation">
-
+    <a class="logo" href="/" aria-label="nCloudxel home"><strong>ncloudxel</strong><span>TECHNOLOGIES</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Main navigation">
       <a href="/about/">About us</a>
-      <a href="/services/">Services</a>
+      <a href="/services/" aria-current="page">Services</a>
       <a href="/industry/">Industries</a>
       <a href="/case-studies/">Case Studies</a>
       <a href="/careers/">Careers</a>
       <a href="/contact/">Contact</a>
-       <a href="/contact/" class="btn-expert">Talk to an Expert</a>
+      <a href="/contact/" class="nav-cta">Talk to an Expert</a>
     </nav>
-
-    <!-- Keep ONLY this one -->
-    <button class="nav-toggle" aria-label="Toggle Menu">☰</button>
-
   </div>
 </header>
-<!-- PAGE HERO -->
-<section class="hero hero-premium "style="height:30vh;">
-  <div class="hero-content">
-    <h1>Our Services</h1>
-  <p>Cloud • DevOps • Security • Cost Optimization</p>
-  </div>
-</section>
 
-
-
-<!-- EXPERTISE -->
- <section class="section light">
-  <div class="container">
-    <h2 class="section-title">What We Offer</h2>
-
-    <div class="cards services-grid">
-
-      <a href="/cloud-datacenter/" class="service-card-link">
-        <div class="service-card">
-          <h2>Cloud & Datacenter Consulting</h2>
-          <p>
-            Design, migrate, and modernize infrastructure across AWS, Azure, GCP,
-            VMware, and OpenStack with scalability and security built in.
-          </p>
-        </div>
-      </a>
-
-      <a href="/devops/" class="service-card-link">
-        <div class="service-card">
-          <h2>DevOps & Platform Engineering</h2>
-          <p>
-          Accelerating delivery with secure, scalable, and cost-optimized platforms.
-          AWS DevOps, Azure DevOps, Jenkins, GitOps, ArgoCD.
-          </p>
-        </div>
-      </a>
-
-      <a href="/devsecops/" class="service-card-link">
-        <div class="service-card">
-          <h2>DevSecOps & Cloud Security</h2>
-          <p>
-          Shift-left security with secure pipelines, secrets management,
-          vulnerability scanning, and compliance automation including
-          SonarCloud, Vault, Secret Manager, Parameter Store, Kube Bench, and Kube Hunter.
-          </p>
-        </div>
-      </a>
-
-      <a href="/kubernetes/" class="service-card-link">
-        <div class="service-card">
-          <h2>Kubernetes & Containers</h2>
-          <p>
-          Enterprise-grade Kubernetes platforms, GitOps workflows, Helm charts,
-          and cost-optimized container orchestration using ECR, ECS, EKS, GCR,
-          Docker, ArgoCD, Docker Hub, and EKS Automode.
-          </p>
-        </div>
-      </a>
-
-      <a href="/finops/" class="service-card-link">
-        <div class="service-card">
-          <h2>FinOps & Cost Optimization</h2>
-          <p>
-          Gain visibility, governance, and cost control across multi-cloud
-          environments to reduce unnecessary cloud spend.
-          </p>
-        </div>
-      </a>
-
-      <a href="/observability/" class="service-card-link">
-        <div class="service-card">
-          <h2>Observability & Reliability</h2>
-          <p>
-          End-to-end monitoring, logging, and alerting using Prometheus, Grafana,
-          and ELK to ensure high availability.
-          </p>
-        </div>
-      </a>
-
-    </div>
-  </div>
-</section>
-<!-- SERVICES OVERVIEW -->
-
-<!-- ADDITIONAL SERVICES -->
-<section class="section">
-  <div class="container">
-    <h2 class="section-title">Additional Capabilities</h2>
-
-    <div class="cards">
-      <div class="card">
-
-        <h3>Terraform Infrastructure as a Code - IaaC</h3>
-        <p>
-          Automate Your Cloud Infrastructure with Terraform.
-        </p>
-      </div>
-
-      <div class="card">
-
-        <h3>Automation Frameworks</h3>
-        <p>
-          Seamless Automation & Testing with Selenium, JUnit, TestNG, Postman, and More,.
-        </p>
-      </div>
-
-      <div class="card">
-
-        <h3>Website Design</h3>
-        <p>
-          Website Design,Website Maintenance
-          Search Engine Optimization,Content Marketing
-          Social Media Marketing
-        </p>
+<main>
+  <section class="hero">
+    <div class="container">
+      <span class="eyebrow">Technology services built around your goals</span>
+      <h1>Make your technology more secure, reliable and cost-efficient.</h1>
+      <p>From cloud foundations to automated delivery and operational visibility, nCloudxel helps teams solve infrastructure challenges and build platforms ready for growth.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="/contact/">Discuss Your Challenge</a>
+        <a class="btn btn-outline" href="#services">Explore Our Services</a>
       </div>
     </div>
-  </div>
-</section>
+  </section>
+  <div class="trust-strip"><div class="container trust-inner">
+    <span>Practical engineering approach</span><span>Cloud and datacenter expertise</span><span>Remote-first engagement</span><span>Recommendations aligned to your needs</span>
+  </div></div>
 
-<!-- CALL TO ACTION -->
-<section class="section light">
-  <div class="container" style="text-align:center;">
-    <h2 class="section-title">Ready to Get Started?</h2>
-    <p>
-      Let’s discuss how we can design, secure, and optimize your cloud platform.
-    </p>
-    <br>
-    <a href="/contact/" class="btn-primary">Contact Our Team</a>
-  </div>
-</section>
-</script>
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How we can help</span>
+        <h2>Services that address real technology challenges</h2>
+        <p>Choose the area you want to improve. We can start with a focused discussion, understand your current environment and recommend practical next steps.</p>
+      </div>
+      <div class="service-grid">
+        <a class="service-card" href="/cloud-datacenter/">
+          <div class="icon">☁</div><h3>Cloud & Datacenter Consulting</h3>
+          <p>Build, migrate and modernize infrastructure across public cloud and private datacenter environments.</p>
+          <ul><li>AWS, Azure and Google Cloud</li><li>VMware and OpenStack platforms</li><li>Architecture, migration and modernization</li></ul>
+          <span class="card-link">Explore cloud consulting <span>→</span></span>
+        </a>
+        <a class="service-card" href="/finops/">
+          <div class="icon">₹</div><h3>FinOps & Cloud Cost Optimization</h3>
+          <p>Understand where cloud spend goes, identify waste and improve cost visibility without losing sight of performance.</p>
+          <ul><li>Cost and usage assessment</li><li>Rightsizing and resource optimization</li><li>Budgets, tagging and governance</li></ul>
+          <span class="card-link">Explore FinOps <span>→</span></span>
+        </a>
+        <a class="service-card" href="/devops/">
+          <div class="icon">⟳</div><h3>DevOps & Platform Engineering</h3>
+          <p>Make software delivery more consistent through automation, repeatable environments and platform practices.</p>
+          <ul><li>CI/CD pipeline implementation</li><li>Terraform and infrastructure as code</li><li>GitOps, Jenkins and Argo CD</li></ul>
+          <span class="card-link">Explore DevOps <span>→</span></span>
+        </a>
+        <a class="service-card" href="/devsecops/">
+          <div class="icon">◇</div><h3>DevSecOps & Cloud Security</h3>
+          <p>Integrate security into engineering workflows and strengthen protection across cloud workloads and delivery pipelines.</p>
+          <ul><li>Pipeline security and vulnerability scanning</li><li>Secrets and configuration management</li><li>Security posture and compliance support</li></ul>
+          <span class="card-link">Explore security <span>→</span></span>
+        </a>
+        <a class="service-card" href="/kubernetes/">
+          <div class="icon">▦</div><h3>Kubernetes & Containers</h3>
+          <p>Design and operate container platforms with deployment standards, automation and operational guardrails.</p>
+          <ul><li>Docker, Kubernetes, EKS and ECS</li><li>Helm and GitOps workflows</li><li>Container platform optimization</li></ul>
+          <span class="card-link">Explore container platforms <span>→</span></span>
+        </a>
+        <a class="service-card" href="/observability/">
+          <div class="icon">◉</div><h3>Observability & Reliability</h3>
+          <p>Improve visibility into applications and infrastructure so teams can detect issues, investigate faster and manage reliability.</p>
+          <ul><li>Metrics, logs and distributed traces</li><li>Prometheus, Grafana and OpenTelemetry</li><li>Alerting and operational dashboards</li></ul>
+          <span class="card-link">Explore observability <span>→</span></span>
+        </a>
+        <a class="service-card" href="/automation/">
+          <div class="icon">⚙</div><h3>Infrastructure & Test Automation</h3>
+          <p>Reduce repetitive manual work with automation for infrastructure, validation and engineering processes.</p>
+          <ul><li>Terraform-based provisioning</li><li>Test automation frameworks</li><li>API and deployment validation</li></ul>
+          <span class="card-link">Discuss automation <span>→</span></span>
+        </a>
+        <a class="service-card" href="/ai-solutions/">
+          <div class="icon">✧</div><h3>AI & Intelligent Automation</h3>
+          <p>Explore practical AI capabilities that support knowledge access, workflow automation and better operational decisions.</p>
+          <ul><li>LLM and RAG solution foundations</li><li>AI workflow and agent integration</li><li>Cloud architecture for AI workloads</li></ul>
+          <span class="card-link">Explore AI solutions <span>→</span></span>
+        </a>
+        <a class="service-card" href="/contact/">
+          <div class="icon">↗</div><h3>Website & Digital Enablement</h3>
+          <p>Support your digital presence with website design, maintenance and practical improvements to the customer experience.</p>
+          <ul><li>Website design and maintenance</li><li>Content and search visibility support</li><li>Discuss scope and requirements</li></ul>
+          <span class="card-link">Discuss your website <span>→</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
 
-<!-- FOOTER -->
+  <section class="section section-soft">
+    <div class="container">
+      <div class="outcome-band">
+        <div><span class="eyebrow">Start with the business problem</span><h2>Not sure which service you need?</h2><p>Tell us what is slowing your team down. We will help you identify the right starting point instead of pushing a one-size-fits-all solution.</p></div>
+        <div class="outcome-list">
+          <div>Cloud bills are difficult to control</div><div>Deployments take too long</div>
+          <div>Infrastructure is hard to monitor</div><div>Security needs more visibility</div>
+          <div>Platforms need modernization</div><div>Manual work is slowing teams</div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<!-- FOOTER -->
-<footer class="footer">
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><span class="eyebrow">A clear way forward</span><h2>How we work with you</h2><p>A focused, collaborative approach that starts with understanding your environment and priorities.</p></div>
+      <div class="process-grid">
+        <div class="process-step"><span class="step-no">01 / UNDERSTAND</span><h3>Discuss</h3><p>Understand your goals, current setup and immediate challenges.</p></div>
+        <div class="process-step"><span class="step-no">02 / ASSESS</span><h3>Review</h3><p>Identify gaps, risks and opportunities for improvement.</p></div>
+        <div class="process-step"><span class="step-no">03 / RECOMMEND</span><h3>Plan</h3><p>Prioritize practical actions based on impact, effort and budget.</p></div>
+        <div class="process-step"><span class="step-no">04 / IMPROVE</span><h3>Deliver</h3><p>Agree the scope and move forward in manageable steps.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <span class="eyebrow">Take the first step</span>
+      <h2>Let's solve your next technology challenge.</h2>
+      <p>Arrange an initial conversation with nCloudxel to discuss your cloud, DevOps, security, cost or reliability priorities.</p>
+      <a class="btn btn-primary" href="/contact/">Request an Initial Consultation</a>
+    </div>
+  </section>
+</main>
+
+<footer>
   <div class="container">
-
     <div class="footer-grid">
-
-      <!-- Brand Column -->
-      <div class="footer-brand">
-        <h3>ncloudxel<span>TECHNOLOGIES</span></h3>
-        <p>
-          Enterprise Cloud, DevOps & Security consulting
-          delivering scalable digital infrastructure globally.
-        </p>
-      </div>
-
-      <!-- Company -->
-      <div class="footer-column">
-        <h4>Company</h4>
-        <ul>
-          <li><a href="/about/">About us </a></li>
-          <li><a href="/case-studies/">Case Studies</a></li>
-          <li><a href="/careers/">Careers</a></li>
-          <li><a href="/contact/">Contact</a></li>
-        </ul>
-      </div>
-
-  <!-- Services -->
-      <div class="footer-column">
-        <h4>Services</h4>
-        <ul>
-        <li><a href="/cloud-datacenter/">Cloud & DC Consulting</a></li>
-          <li><a href="/devops/">DevOps Engineering</a></li>
-          <li><a href="/devsecops/">Security & Compliance</a></li>
-          <li><a href="/finops/">FinOps Optimization</a></li>
-        </ul>
-      </div>
-
-
-      <!-- Contact -->
-      <div class="footer-column">
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="#">India • Global Delivery</a></li>
-          <li><a href="mailto:info@ncloudxel.in">info@ncloudxel.in</a></li>
-          <li><a href="#">Plot 5/8 , Sector-5 Sahibabad,Pin Code 201005</a></li>
-        </ul>
-      </div>
-
+      <div class="footer-brand"><strong>ncloudxel TECHNOLOGIES</strong><p>Cloud, DevOps, security and infrastructure engineering to help businesses build and operate dependable technology platforms.</p></div>
+      <div class="footer-col"><h4>Company</h4><a href="/about/">About us</a><a href="/industry/">Industries</a><a href="/case-studies/">Case Studies</a><a href="/careers/">Careers</a><a href="/contact/">Contact</a></div>
+      <div class="footer-col"><h4>Services</h4><a href="/cloud-datacenter/">Cloud & Datacenter</a><a href="/finops/">FinOps</a><a href="/devops/">DevOps</a><a href="/devsecops/">Security</a><a href="/observability/">Observability</a></div>
+      <div class="footer-col"><h4>Contact</h4><a href="mailto:info@ncloudxel.in">info@ncloudxel.in</a><a href="/contact/">India • Global Delivery</a><a href="/contact/">Discuss a project</a></div>
     </div>
-
-    <!-- Bottom Bar -->
-    <div class="footer-bottom">
-      <div>
-        © 2024 ncloudxel TECHNOLOGIES. All rights reserved.
-      </div>
-
-      <div class="footer-social">
-        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="privacy.html">Privacy Policy</a>
-      </div>
-    </div>
-
+    <div class="footer-bottom"><span>© 2026 ncloudxel Technologies. All rights reserved.</span><span><a href="/privacy/">Privacy Policy</a></span></div>
   </div>
-  
-
 </footer>
 <script>
-document.addEventListener('contextmenu', e => e.preventDefault());
-document.addEventListener('keydown', e => {
-  if (
-    e.key === 'F12' ||
-    (e.ctrlKey && ['u','s','c','p'].includes(e.key.toLowerCase()))
-  ) e.preventDefault();
-});
-
-  const toggle = document.querySelector(".nav-toggle");
-const nav = document.querySelector(".nav-links");
-
-if (toggle) {
-  toggle.addEventListener("click", () => {
-    nav.classList.toggle("active");
-  });
-}
+  const menuButton = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.nav');
+  if (menuButton && nav) {
+    menuButton.addEventListener('click', () => {
+      const isOpen = nav.classList.toggle('active');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+      menuButton.textContent = isOpen ? '×' : '☰';
+    });
+  }
 </script>
 </body>
-
-<script>
-(function () {
-
-    // Disable right-click context menu
-    document.addEventListener('contextmenu', function(e) {
-        e.preventDefault();
-    });
-
-    // Block common keyboard shortcuts
-    document.addEventListener('keydown', function(e) {
-
-        const key = e.key.toLowerCase();
-
-        // F12
-        if (e.key === 'F12') {
-            e.preventDefault();
-            return false;
-        }
-
-        // Ctrl + U, Ctrl + S, Ctrl + Shift + I/J/C
-        if (e.ctrlKey || e.metaKey) {
-
-            if (['u', 's', 'p'].includes(key)) {
-                e.preventDefault();
-                return false;
-            }
-
-            if (e.shiftKey && ['i', 'j', 'c'].includes(key)) {
-                e.preventDefault();
-                return false;
-            }
-        }
-
-    }, true);
-
-})();
-</script>
-
 </html>
