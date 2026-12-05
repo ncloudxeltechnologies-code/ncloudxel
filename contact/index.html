@@ -1,134 +1,97 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Contact | ncloudxel Technologies</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="/assets/css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Talk to ncloudxel Technologies about cloud architecture, FinOps, DevOps, security, Kubernetes and observability requirements.">
+<title>Contact | ncloudxel Technologies</title>
+<link rel="stylesheet" href="/assets/css/style.css">
+<style>
+
+/* Contact page: follows the shared ncloudxel dark theme and global typography */
+.contact-hero{padding:76px 0 62px;background:linear-gradient(135deg,#0A0F1C 0%,#101D32 58%,#0A1425 100%);border-bottom:1px solid #20334f}
+.contact-kicker{display:block;color:#82B5FF;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px}
+.contact-hero h1{max-width:850px;color:#F4F7FC;font-size:clamp(34px,4.6vw,54px);line-height:1.13;margin:0 0 16px}
+.contact-hero p{max-width:760px;color:#B9C8DD;font-size:17px;line-height:1.8;margin:0}
+.contact-main{padding:62px 0;background:#0A0F1C}
+.contact-layout-new{display:grid;grid-template-columns:.88fr 1.12fr;gap:22px;align-items:start}
+.contact-info-panel,.contact-form-panel{background:#111D31;border:1px solid #263B59;border-radius:14px;padding:27px}
+.contact-info-panel h2,.contact-form-panel h2{color:#F4F7FC;font-size:24px;line-height:1.3;margin:7px 0 12px}
+.contact-info-panel>p,.contact-form-panel>p{color:#B9C8DD;font-size:14px;line-height:1.8;margin:0 0 20px}
+.contact-detail{display:flex;gap:13px;padding:15px 0;border-top:1px solid #263B59}
+.contact-detail-icon{width:36px;height:36px;flex:0 0 36px;display:grid;place-items:center;border-radius:9px;background:#203B61;color:#82B5FF;font-size:17px}
+.contact-detail strong{display:block;color:#F4F7FC;font-size:13px}
+.contact-detail a,.contact-detail span{color:#B9C8DD;font-size:13px;overflow-wrap:anywhere}
+.contact-detail a:hover{color:#82B5FF}
+.contact-hint{border:1px solid #2A4263;background:#14243A;border-radius:10px;padding:14px;color:#B9C8DD;font-size:12px;line-height:1.7;margin-top:18px}
+.contact-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.contact-field{display:flex;flex-direction:column;gap:6px}
+.contact-field.full{grid-column:1/-1}
+.contact-field label{font-size:12px;font-weight:700;color:#E7F0FC}
+.contact-field input,.contact-field select,.contact-field textarea{width:100%;padding:12px 13px;border-radius:8px;border:1px solid #344b69;background:#0B1526;color:#F4F7FC;font:inherit;font-size:13px;outline:none}
+.contact-field input::placeholder,.contact-field textarea::placeholder{color:#8194af}
+.contact-field select{color:#C7D4E7}
+.contact-field input:focus,.contact-field select:focus,.contact-field textarea:focus{border-color:#5795ff;box-shadow:0 0 0 3px rgba(79,140,255,.14)}
+.contact-field textarea{min-height:125px;resize:vertical}
+.contact-submit{margin-top:17px;border:0;border-radius:8px;background:#397DE0;color:#fff;padding:13px 20px;font:inherit;font-weight:700;cursor:pointer}
+.contact-form-note{color:#8FA8C8;font-size:11px;line-height:1.7;margin:12px 0 0}
+.contact-bottom{padding:38px 0;background:#0D1728;border-top:1px solid #1d304b}
+.contact-bottom-inner{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.contact-bottom h2{color:#F4F7FC;font-size:22px;margin:0 0 5px}
+.contact-bottom p{color:#B9C8DD;margin:0;font-size:13px}
+.contact-bottom-actions{display:flex;gap:10px;flex-wrap:wrap}
+.contact-bottom-actions a{display:inline-flex;padding:10px 16px;border-radius:8px;border:1px solid #476487;color:#E7F0FC;font-weight:700;font-size:13px}
+.contact-bottom-actions a:first-child{background:#397DE0;border-color:#397DE0;color:#fff}
+@media(max-width:760px){.contact-layout-new{grid-template-columns:1fr}.contact-hero{padding:58px 0 48px}.contact-main{padding:46px 0}.contact-bottom-inner{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.contact-form-grid{grid-template-columns:1fr}.contact-field.full{grid-column:auto}.contact-info-panel,.contact-form-panel{padding:20px}}
+
+</style>
 </head>
 <body>
-
-<!-- TOP BAR -->
-
-<header class="premium-header">
-  <div class="container header-inner">
-
-    <div class="site-logo">
-      <span class="brand-main">ncloudxel</span>
-      <span class="brand-sub">TECHNOLOGIES</span>
-    </div>
-
-     <nav class="nav-links" aria-label="Main navigation">
+<header class="premium-header"><div class="container header-inner">
+<a class="site-logo" href="/"><span class="brand-main">ncloudxel</span><span class="brand-sub">TECHNOLOGIES</span></a>
+<nav class="nav-links" aria-label="Main navigation">
       <a href="/about/">About us</a>
       <a href="/services/">Services</a>
       <a href="/industry/">Industries</a>
       <a href="/case-studies/">Case Studies</a>
       <a href="/careers/">Careers</a>
-      <a href="/contact/">Contact</a>
+      <a class="active" href="/contact/">Contact</a>
        <a href="/contact/" class="btn-expert">Talk to an Expert</a>
-    </nav>
+</nav>
+<button class="nav-toggle" type="button" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+</div></header>
+<main>
 
-    <!-- Keep ONLY this one -->
-    <button class="nav-toggle" aria-label="Toggle Menu">☰</button>
+<section class="contact-hero"><div class="container">
+<span class="contact-kicker">Let's talk about your next step</span>
+<h1>Tell us what your technology needs to do.</h1>
+<p>Whether you are planning a cloud transformation, controlling infrastructure costs or improving delivery and reliability, start with a conversation about your goals.</p>
+</div></section>
+<section class="contact-main"><div class="container contact-layout-new">
+<aside class="contact-info-panel"><span class="contact-kicker">Connect with ncloudxel</span><h2>A practical conversation. Focused on your priorities.</h2><p>Share a little about your environment and the challenge you want to solve. We will use the details to understand the context and discuss a suitable next step.</p>
+<div class="contact-detail"><div class="contact-detail-icon">✉</div><div><strong>Email</strong><a href="mailto:info@ncloudxel.in">info@ncloudxel.in</a></div></div>
+<div class="contact-detail"><div class="contact-detail-icon">☎</div><div><strong>Phone</strong><a href="tel:+919311663343">+91 93116 63343</a></div></div>
+<div class="contact-detail"><div class="contact-detail-icon">⌖</div><div><strong>Location</strong><span>Sector 5, Sahibabad, Uttar Pradesh, India</span></div></div>
+<div class="contact-hint">Useful details to include: your current platform, key business objective, major pain point and any timeline or constraints.</div>
+</aside>
+<section class="contact-form-panel"><span class="contact-kicker">Project enquiry</span><h2>How can we help?</h2><p>Complete the form and provide enough context for us to understand your requirement.</p>
+<form action="https://formspree.io/f/xojqwypy" method="POST">
+<div class="contact-form-grid">
+<div class="contact-field"><label for="name">Full name *</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required></div>
+<div class="contact-field"><label for="email">Business email *</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required></div>
+<div class="contact-field"><label for="company">Company *</label><input id="company" name="company" type="text" autocomplete="organization" placeholder="Company name" required></div>
+<div class="contact-field"><label for="country">Country</label><input id="country" name="country" type="text" autocomplete="country-name" placeholder="Your country"></div>
+<div class="contact-field full"><label for="service">What would you like to discuss?</label><select id="service" name="service"><option value="">Select an area (optional)</option><option>Cloud &amp; Datacenter</option><option>FinOps &amp; Cost Optimization</option><option>DevOps &amp; Platform Engineering</option><option>DevSecOps &amp; Security</option><option>Kubernetes</option><option>Observability &amp; Monitoring</option><option>AI Solutions</option><option>Other / Not sure yet</option></select></div>
+<div class="contact-field full"><label for="requirements">Tell us about your requirement *</label><textarea id="requirements" name="requirements" placeholder="What are you trying to achieve? What challenges are you facing? Add any relevant platform or timeline details." required></textarea></div>
+</div>
+<button class="contact-submit" type="submit">Send enquiry →</button>
+<p class="contact-form-note">Fields marked * are required. Your information will be used to respond to this enquiry. Please do not include passwords, access keys or confidential credentials.</p>
+</form></section>
+</div></section>
+<section class="contact-bottom"><div class="container contact-bottom-inner"><div><h2>Prefer email or a quick call?</h2><p>Contact us directly and mention the service you are interested in.</p></div><div class="contact-bottom-actions"><a href="mailto:info@ncloudxel.in">Email ncloudxel →</a><a href="tel:+919311663343">Call us</a></div></div></section>
 
-  </div>
-</header>
-<!-- HERO SECTION -->
-<section class="hero hero-premium" style="height:39vh;">
-  <div class="hero-content">
-    <h1>Engage With Our Cloud Architecture Team</h1>
-    <p>
-      Partner with ncloudxel to design secure, scalable, and cost-efficient
-      cloud environments tailored to your business.
-    </p>
-  </div>
-</section>
-
-<!-- CONTACT SECTION -->
-<section class="section light">
-  <div class="container contact-layout">
-
-    <!-- LEFT CONTENT -->
-    <div class="contact-left">
-
-      <h2>Why Work With ncloudxel?</h2>
-
-      <p>
-        We help enterprises and growth-stage companies modernize their
-        infrastructure with architecture-led cloud transformation strategies.
-      </p>
-
-      <div class="trust-metrics">
-        <div>
-          <strong>16+</strong>
-          <span>Founder led-Industry Experience</span>
-        </div>
-
-        <div>
-          <strong>30+</strong>
-          <span>Projects Delivered</span>
-        </div>
-
-        <div>
-          <strong>99.9%</strong>
-          <span>Infrastructure Uptime</span>
-        </div>
-
-        <div>
-          <strong>30%</strong>
-          <span>Average Cost Optimization</span>
-        </div>
-      </div>
-
-      <div class="direct-contact">
-        <p><strong>Email:</strong> info@ncloudxel.in</p>
-        <p><strong>Phone:</strong> +91 93116 63343</p>
-        <p><strong>Contact info:</strong>, Plot 5/8 , Sector-5 Sahibabad,Pin Code 201005,India</p>
-      </div>
-
-    </div>
-
-    <!-- RIGHT FORM -->
-    <div class="contact-right">
-
-      <h2>Explore Solution with Requirements</h2>
-
-      <form class="pricing-form"
-            action="https://formspree.io/f/xojqwypy"
-            method="POST">
-
-        <input type="text" name="name"
-               placeholder="Full Name"
-               required>
-
-        <input type="email" name="email"
-               placeholder="Business Email"
-               required>
-
-        <input type="text" name="company"
-               placeholder="Company Name"
-               required>
-
-        <input type="text" name="country"
-               placeholder="Country">
-
-        <textarea name="requirements"
-                  placeholder="Briefly describe your cloud or infrastructure requirements"
-                  rows="4"
-                  required></textarea>
-
-        <button type="submit"
-                class="btn-primary full">
-          Speak to an Architect
-        </button>
-
-      </form>
-
-    </div>
-
-  </div>
-</section>
-
+</main>
 <!-- FOOTER -->
 <footer class="footer">
   <div class="container">
@@ -154,7 +117,6 @@
           <li><a href="/contact/">Contact</a></li>
         </ul>
       </div>
-
   <!-- Services -->
       <div class="footer-column">
         <h4>Services</h4>
@@ -182,7 +144,7 @@
     <!-- Bottom Bar -->
     <div class="footer-bottom">
       <div>
-        © 2024 ncloudxel TECHNOLOGIES. All rights reserved.
+        © 2026 ncloudxel TECHNOLOGIES. All rights reserved.
       </div>
 
       <div class="footer-social">
@@ -193,26 +155,20 @@
     </div>
 
   </div>
-  
 
 </footer>
-
 <script>
-document.addEventListener('contextmenu', e => e.preventDefault());
-document.addEventListener('keydown', e => {
-  if (
-    e.key === 'F12' ||
-    (e.ctrlKey && ['u','s','c','p'].includes(e.key.toLowerCase()))
-  ) e.preventDefault();
-});
+(function () {
   const toggle = document.querySelector(".nav-toggle");
-const nav = document.querySelector(".nav-links");
-
-if (toggle) {
-  toggle.addEventListener("click", () => {
-    nav.classList.toggle("active");
-  });
-}
+  const nav = document.querySelector(".nav-links");
+  if (toggle && nav) {
+    toggle.addEventListener("click", function () {
+      const expanded = toggle.getAttribute("aria-expanded") === "true";
+      toggle.setAttribute("aria-expanded", String(!expanded));
+      nav.classList.toggle("active");
+    });
+  }
+})();
 </script>
 </body>
 </html>
