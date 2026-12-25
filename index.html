@@ -53,12 +53,22 @@
 .nc-result{display:none;border-radius:12px;background:#172e4b;padding:18px;margin-top:12px}
 .nc-result.is-active{display:block}.nc-result p{color:#c3d2e5;line-height:1.6}
 .nc-result a{color:#8db8ff;font-weight:800;text-decoration:none}
+.nc-academy{margin-top:24px;padding:28px;border:1px solid #315b8a;border-radius:18px;background:linear-gradient(120deg,#142c49,#122238);display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:center}
+.nc-academy h2{font-size:clamp(25px,3vw,34px);line-height:1.2;margin:10px 0}
+.nc-academy p{color:#b9c9dc;line-height:1.7;margin:0}
+.nc-academy-kicker{color:#8fb8ff;font-size:12px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase}
+.nc-academy-side{padding:20px;border:1px solid #345578;border-radius:14px;background:#0f1e31}
+.nc-academy-side strong{display:block;margin-bottom:10px}
+.nc-academy-tags{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.nc-academy-tags span{font-size:12px;color:#dce9fb;border:1px solid #38516f;background:#172b43;border-radius:999px;padding:7px 10px}
+.nc-academy-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(110deg,#4f8cff,#2870dc);color:#fff;text-decoration:none;font-weight:800;padding:13px 18px;border-radius:9px}
+.nc-academy-link:hover{filter:brightness(1.1)}
 .nc-trust{padding:45px 0}
 .nc-trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .nc-trust-item{border-left:2px solid #4f8cff;padding:6px 16px}
 .nc-trust-item strong{display:block;margin-bottom:6px}.nc-trust-item span{font-size:13px;line-height:1.6;color:#aebed2}
 @media(max-width:850px){.nc-service-grid{grid-template-columns:repeat(2,1fr)}.nc-proof-row{grid-template-columns:repeat(2,1fr)}.nc-choice-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.nc-home,.nc-section{padding:52px 0}.nc-service-grid,.nc-choice-grid,.nc-trust-grid{grid-template-columns:1fr}.nc-offer{align-items:flex-start;flex-direction:column}.nc-hero-copy{font-size:16px}.nc-service{min-height:unset}}
+@media(max-width:560px){.nc-home,.nc-section{padding:52px 0}.nc-service-grid,.nc-choice-grid,.nc-trust-grid{grid-template-columns:1fr}.nc-offer{align-items:flex-start;flex-direction:column}.nc-academy{grid-template-columns:1fr;padding:22px}.nc-hero-copy{font-size:16px}.nc-service{min-height:unset}}
 </style>
 
 </head>
@@ -79,6 +89,7 @@
       <a href="/services/">Services</a>
       <a href="/industry/">Industries</a>
       <a href="/case-studies/">Case Studies</a>
+      <a href="https://learn.ncloudxel.in/">Academy</a>
       <a href="/careers/">Careers</a>
       <a href="/contact/">Contact</a>
        <a href="/contact/" class="btn-expert">Talk to an Expert</a>
@@ -139,7 +150,26 @@
 <button class="nc-choice" type="button" data-solution="modernize" aria-pressed="false">My infrastructure needs modernization</button>
 <button class="nc-choice" type="button" data-solution="ai" aria-pressed="false">I want to take an AI use case to production</button>
 </div><div class="nc-result" id="ncSolutionResult" aria-live="polite"><strong id="ncSolutionTitle"></strong><p id="ncSolutionText"></p><a id="ncSolutionLink" href="/contact/">Explore this solution →</a></div>
-</div></div></section>
+</div>
+<div class="nc-academy" id="academy">
+  <div>
+    <span class="nc-academy-kicker">Looking to build your technology skills?</span>
+    <h2>Learn how cloud technology works — and put it into practice.</h2>
+    <p>Explore guided learning paths in AWS, Cloud Architecture, DevOps, Cybersecurity and AI. Build practical skills through structured lessons, hands-on projects and certification-focused preparation.</p>
+  </div>
+  <div class="nc-academy-side">
+    <strong>nCloudxel Academy</strong>
+    <div class="nc-academy-tags">
+      <span>AWS & Cloud</span>
+      <span>Cloud Architecture</span>
+      <span>DevOps</span>
+      <span>AI & GenAI</span>
+      <span>Cybersecurity</span>
+    </div>
+    <a class="nc-academy-link" href="https://learn.ncloudxel.in/">Explore Learning Paths <span aria-hidden="true">↗</span></a>
+  </div>
+</div>
+</div></section>
 <script>
 (function(){
 const data={
@@ -206,6 +236,7 @@ document.getElementById("ncSolutionResult").classList.add("is-active");
         <ul>
           <li><a href="/about/">About us </a></li>
           <li><a href="/case-studies/">Case Studies</a></li>
+          <li><a href="https://learn.ncloudxel.in/">nCloudxel Academy</a></li>
           <li><a href="/careers/">Careers</a></li>
           <li><a href="/contact/">Contact</a></li>
         </ul>
